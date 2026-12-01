@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BV_THEME_VERSION', '1.30.3' );
+define( 'BV_THEME_VERSION', '1.30.4' );
 define( 'BV_THEME_DIR', get_template_directory() );
 define( 'BV_THEME_URI', get_template_directory_uri() );
 
@@ -46,3 +46,4 @@ require_once BV_THEME_DIR . '/inc/import-nl.php';
 require_once BV_THEME_DIR . '/inc/rebuild.php';
 require_once BV_THEME_DIR . '/inc/security.php';
 require_once BV_THEME_DIR . '/inc/integrations.php';
+require_once BV_THEME_DIR . '/inc/brevo-routing.php';

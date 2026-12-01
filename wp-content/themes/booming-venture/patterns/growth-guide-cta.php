@@ -30,7 +30,7 @@ $img   = bv_image( 'growth-guide' );
 			<h2 class="wp-block-heading has-base-color has-text-color has-4-xl-font-size">Get Your Free Growth Strategy Guide</h2>
 			<!-- /wp:heading -->
 			<!-- wp:paragraph {"fontSize":"lg"} -->
-			<p class="has-lg-font-size">The UNIFY growth playbook in one PDF: the frameworks, templates and checklists we use in client work, ready to apply to your own funnel.</p>
+			<p class="has-lg-font-size">The UNIFY growth playbook for B2B companies in one PDF: the frameworks, checklists and templates we use in client work, now with GEO for AI search.</p>
 			<!-- /wp:paragraph -->
 
 			<!-- wp:html -->
@@ -38,29 +38,29 @@ $img   = bv_image( 'growth-guide' );
 				<div class="bv-gg-feature">
 					<span class="bv-gg-feature__icon" aria-hidden="true"><?php echo bv_icon( 'check', 16 ); ?></span>
 					<div>
-						<p class="bv-gg-feature__title">Growth Frameworks</p>
-						<p class="bv-gg-feature__copy">Proven methodologies for sustainable growth</p>
+						<p class="bv-gg-feature__title">UNIFY Framework 2.0</p>
+						<p class="bv-gg-feature__copy">Five phases for one growth engine</p>
 					</div>
 				</div>
 				<div class="bv-gg-feature">
 					<span class="bv-gg-feature__icon" aria-hidden="true"><?php echo bv_icon( 'check', 16 ); ?></span>
 					<div>
-						<p class="bv-gg-feature__title">ROI Templates</p>
-						<p class="bv-gg-feature__copy">Calculate and track your marketing ROI</p>
+						<p class="bv-gg-feature__title">ROI calculator</p>
+						<p class="bv-gg-feature__copy">Work out CAC and payback in minutes</p>
 					</div>
 				</div>
 				<div class="bv-gg-feature">
 					<span class="bv-gg-feature__icon" aria-hidden="true"><?php echo bv_icon( 'check', 16 ); ?></span>
 					<div>
-						<p class="bv-gg-feature__title">AI Implementation</p>
-						<p class="bv-gg-feature__copy">Step-by-step AI integration guide</p>
+						<p class="bv-gg-feature__title">GEO for AI search</p>
+						<p class="bv-gg-feature__copy">Get named by ChatGPT, Claude and Perplexity</p>
 					</div>
 				</div>
 				<div class="bv-gg-feature">
 					<span class="bv-gg-feature__icon" aria-hidden="true"><?php echo bv_icon( 'check', 16 ); ?></span>
 					<div>
-						<p class="bv-gg-feature__title">Case Studies</p>
-						<p class="bv-gg-feature__copy">Real examples from successful clients</p>
+						<p class="bv-gg-feature__title">25-point check</p>
+						<p class="bv-gg-feature__copy">Find what slows your growth</p>
 					</div>
 				</div>
 			</div>
@@ -72,7 +72,7 @@ $img   = bv_image( 'growth-guide' );
 				<h3 class="wp-block-heading has-contrast-color has-text-color has-xl-font-size">Get the free Growth Strategy Guide</h3>
 				<!-- /wp:heading -->
 				<!-- wp:paragraph {"fontSize":"sm","textColor":"muted"} -->
-				<p class="has-muted-color has-text-color has-sm-font-size">Frameworks, templates and real case studies, delivered in one PDF.</p>
+				<p class="has-muted-color has-text-color has-sm-font-size">Frameworks, checklists and figures from the B2B GEO Index, in one PDF.</p>
 				<!-- /wp:paragraph -->
 				<!-- wp:group {"className":"bv-cf7-slot","layout":{"type":"default"}} -->
 				<div class="wp-block-group bv-cf7-slot"><!-- wp:shortcode -->[contact-form-7 id="e46231e" title="Growth Guide"]<!-- /wp:shortcode --></div>

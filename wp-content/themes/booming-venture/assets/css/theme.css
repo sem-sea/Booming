@@ -1460,6 +1460,9 @@ section.wp-block-group > .wp-block-group .wp-block-paragraph.has-text-align-cent
  * the static fallback to avoid a double-form. Detect via :has() on
  * any real wpcf7 element. */
 .bv-cf7-slot:has(.wpcf7) + .bv-form-fallback--inline { display: none; }
+.bv-consent { margin: .25rem 0 .75rem; font-size: .8125rem; line-height: 1.45; color: var(--wp--preset--color--muted, #5b6b80); }
+.bv-consent label { display: flex; gap: .5rem; align-items: flex-start; cursor: pointer; }
+.bv-consent input[type="checkbox"] { width: 1rem; height: 1rem; margin: .15rem 0 0; flex: 0 0 auto; accent-color: var(--wp--preset--color--booming-600, #0284c7); }
 .bv-form-fallback__label {
 	font-size: 0.875rem;
 	font-weight: 600;
