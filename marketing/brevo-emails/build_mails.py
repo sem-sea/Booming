@@ -4,8 +4,8 @@ import json, html as H
 
 SITE = 'https://boomingventure.com'
 PDF = {
-    'nl': SITE + '/wp-content/uploads/2026/12/Groeistrategiegids-UNIFY-2.0-Booming-Venture.pdf',
-    'en': SITE + '/wp-content/uploads/2026/12/Growth-Strategy-Guide-UNIFY-2.0-Booming-Venture.pdf',
+    'nl': SITE + '/wp-content/uploads/2026/12/Groeistrategiegids-UNIFY-Framework-2.0.pdf',
+    'en': SITE + '/wp-content/uploads/2026/12/Growth-Strategy-Guide-UNIFY-Framework-2.0.pdf',
 }
 URL = {
     'nl': dict(home=SITE + '/nl/', check=SITE + '/nl/ai-check/', index=SITE + '/nl/b2b-geo-index/', qs=SITE + '/nl/boardroom-quickscan/', roi=SITE + '/nl/roi-forecaster/'),
