@@ -297,7 +297,7 @@ POSTS["welke-bedrijfspaginas-ai-assistenten-citeren"] = dict(
 )
 
 # ------------------------------------------------------------------ crawler checklist
-POSTS["ai-crawler-checklist-b2b-website"] = dict(
+POSTS["checklist-ai-crawlers-b2b-website"] = dict(
     en="ai-crawler-checklist-b2b-website",
     title="Kan ChatGPT je website lezen? Een checklist van 12 punten voor AI-crawlers",
     excerpt="Geen van de grote AI-crawlers voert JavaScript uit. Met deze 12 checks zie je of ChatGPT, Claude en Perplexity je B2B-website kunnen lezen.",
@@ -395,7 +395,7 @@ POSTS["helpt-llms-txt-ai-zichtbaarheid"] = dict(
             "<strong>Verdien vermeldingen op andere sites.</strong> Merkvermeldingen hadden een correlatie van 0,664 met zichtbaarheid in AI Overviews in het " + a("onderzoek van Ahrefs uit 2025", U["ahrefs_brand"]) + ".",
             "<strong>Meld je sitemap aan bij Bing</strong>, de index achter Microsoft Copilot.",
         ]),
-        p("Onze " + a("checklist voor AI-crawlers", blog("ai-crawler-checklist-b2b-website")) + " maakt van de eerste vier punten een test van een half uur."),
+        p("Onze " + a("checklist voor AI-crawlers", blog("checklist-ai-crawlers-b2b-website")) + " maakt van de eerste vier punten een test van een half uur."),
     ] + faq([
         ("Gebruikt Google llms.txt?", "Googlebot deed 13% van de verzoeken naar llms.txt in de data van Ahrefs, maar een verzoek is nog geen gebruik. Geen enkel onderzoek liet een effect op posities of citaties zien."),
         ("Moeten we onze llms.txt weghalen?", "Dat hoeft niet. Het doet geen meetbare schade. Tel het alleen niet als GEO-werk."),
@@ -442,7 +442,7 @@ POSTS["ai-zichtbaarheid-cybersecurity-leveranciers"] = dict(
             "<strong>Publiceer eigen onderzoek.</strong> Onderzoeksrapporten hadden de grootste directe invloed op de keuze. Zet de kernuitkomsten op een open pagina zodat assistenten ze kunnen citeren.",
             "<strong>Laat reviews groeien</strong> op G2, Gartner Peer Insights en PeerSpot. Vakgenoten zijn de belangrijkste bron om leveranciers te ontdekken.",
             "<strong>Kom op onafhankelijke beste-lijsten</strong> voor je categorie. Ons artikel over " + a("de lijsten die AI-assistenten citeren", blog("best-of-lijsten-ai-assistenten")) + " legt uit hoe.",
-            "<strong>Controleer de toegang voor crawlers.</strong> Securityleveranciers hebben vaak strenge firewalls. Zorg dat OAI-SearchBot, Claude-SearchBot, PerplexityBot en Bingbot erdoor komen. Onze " + a("checklist voor AI-crawlers", blog("ai-crawler-checklist-b2b-website")) + " kost een half uur.",
+            "<strong>Controleer de toegang voor crawlers.</strong> Securityleveranciers hebben vaak strenge firewalls. Zorg dat OAI-SearchBot, Claude-SearchBot, PerplexityBot en Bingbot erdoor komen. Onze " + a("checklist voor AI-crawlers", blog("checklist-ai-crawlers-b2b-website")) + " kost een half uur.",
         ]),
     ] + faq([
         ("Telt Microsoft Copilot voor securityleveranciers?", "Ja. Veel securityteams werken in Microsoft 365, en Forrester zag dat zakelijke kopers Copilot vier keer zo vaak gebruiken als consumenten. Copilot zoekt via Bing, dus indexering in Bing telt mee."),
@@ -585,7 +585,7 @@ POSTS["schema-markup-b2b-ai-zoeken"] = dict(
         ("Moeten we FAQ-markup toevoegen?", "Markeer echte vragen en antwoorden die op de pagina staan. Voeg geen markup toe voor content die er niet is."),
         ("Werkt Google Tag Manager voor schema?", "Markup die JavaScript toevoegt, kan worden gemist door AI-crawlers die geen scripts uitvoeren. Op de server is veiliger."),
     ]) + [
-        cta("Wil je weten of je schema helpt of juist schaadt? " + QS + ". Bekijk ook ons " + GEO + " of lees de " + a("checklist voor AI-crawlers", blog("ai-crawler-checklist-b2b-website")) + "."),
+        cta("Wil je weten of je schema helpt of juist schaadt? " + QS + ". Bekijk ook ons " + GEO + " of lees de " + a("checklist voor AI-crawlers", blog("checklist-ai-crawlers-b2b-website")) + "."),
     ],
 )
 
@@ -679,7 +679,7 @@ POSTS["ai-zichtbaarheid-sprint-30-dagen"] = dict(
         ("Kunnen we zelf een sprint doen?", "Ja, met het plan hierboven. Het moeilijke deel is vragen kiezen die echt bij je kopers passen, en vermeldingen op andere sites verdienen."),
         ("Wat gebeurt er na de sprint?", "Je houdt de vragen, de data en de meting. Veel teams gaan door met maandelijkse begeleiding voor content en autoriteit; anderen nemen het zelf over."),
     ]) + [
-        cta("Wil je dit plan voor je eigen merk? Bekijk ons " + GEO + ", of " + QS.replace("Vraag", "vraag") + " en we bepalen samen de omvang. Lees ook " + a("hoe je een GEO-bureau kiest", blog("geo-bureau-kiezen-10-vragen")) + " en de " + a("checklist voor AI-crawlers", blog("ai-crawler-checklist-b2b-website")) + "."),
+        cta("Wil je dit plan voor je eigen merk? Bekijk ons " + GEO + ", of " + QS.replace("Vraag", "vraag") + " en we bepalen samen de omvang. Lees ook " + a("hoe je een GEO-bureau kiest", blog("geo-bureau-kiezen-10-vragen")) + " en de " + a("checklist voor AI-crawlers", blog("checklist-ai-crawlers-b2b-website")) + "."),
     ],
 )
 
