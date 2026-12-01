@@ -38,6 +38,9 @@ def build(lang):
     def boxes(items):
         return '<ul class="boxes">' + ''.join(f'<li><i></i><span>{x}</span></li>' for x in items) + '</ul>'
 
+    def pics(a, b):
+        return f'<div class="pics"><img src="{IMG}{a}.jpg" alt=""><img src="{IMG}{b}.jpg" alt=""></div>'
+
     def src(text):
         return f'<p class="src">{text}</p>'
 
@@ -53,12 +56,11 @@ def build(lang):
       <div class="cover-meta">{t('Versie 2.0 · december 2026', 'Version 2.0 · December 2026')}</div>
     </div>
     <div class="mosaic">
-      <div class="m p" style="grid-area:1/4;background-image:url({IMG}team-notes.jpg)"></div>
-      <div class="m teal" style="grid-area:2/3"></div><div class="m tri" style="grid-area:2/4"></div>
-      <div class="m p" style="grid-area:3/2;background-image:url({IMG}team-teal.jpg)"></div>
-      <div class="m navy" style="grid-area:3/3"></div><div class="m p" style="grid-area:3/4;background-image:url({IMG}duo-women.jpg)"></div>
-      <div class="m p" style="grid-area:4/1;background-image:url({IMG}duo-men.jpg)"></div><div class="m teal" style="grid-area:4/2"></div>
-      <div class="m tri2" style="grid-area:4/3"></div>
+      <div class="m p" style="grid-area:1/3/2/5"><img src="{IMG}team-notes.jpg" alt=""></div>
+      <div class="m teal" style="grid-area:2/2"></div><div class="m p" style="grid-area:2/3/3/5"><img src="{IMG}team-teal.jpg" alt=""></div>
+      <div class="m p" style="grid-area:3/1/4/3"><img src="{IMG}duo-women.jpg" alt=""></div>
+      <div class="m navy" style="grid-area:3/3"></div><div class="m tri" style="grid-area:3/4"></div>
+      <div class="m tri2" style="grid-area:4/1"></div><div class="m p" style="grid-area:4/2/5/4"><img src="{IMG}duo-men.jpg" alt=""></div>
       <div class="m logo" style="grid-area:4/4"><span>Booming<br>Venture</span></div>
     </div>
     ''', 'cover', foot=False)
@@ -78,7 +80,7 @@ def build(lang):
     toc_html = ''.join(f'<div class="toc-i"><b>{k or "+"}</b><div><h3>{a}</h3><p>{d}</p></div></div>' for k, a, d in toc)
     page(f'''
     <div class="about">
-      <div class="about-img" style="background-image:url({IMG}team-board.jpg)"></div>
+      <img class="about-img" src="{IMG}team-board.jpg" alt="">
       <div class="about-txt"><h2>{t('Over Booming Venture', 'About Booming Venture')}</h2>
       <p><b>{t('Booming Venture uit Rotterdam helpt B2B-bedrijven aan meer klanten uit Google, LinkedIn en AI-antwoordmachines zoals ChatGPT en Perplexity.',
                'Booming Venture, based in Rotterdam, helps B2B companies win more clients from Google, LinkedIn and AI answer engines like ChatGPT and Perplexity.')}</b>
@@ -90,8 +92,8 @@ def build(lang):
     ''')
 
     # ------------------------------------------------------------------ 3 divider
-    page(f'''<div class="divider" style="background-image:url({IMG}woman-tablet.jpg)"><div class="veil"></div>
-      <i class="vrule top"></i><p>{t('Verbind strategie, tools en teams tot <b>één groeimotor</b>.', 'Connect strategy, tools and teams into <b>one growth engine</b>.')}</p><i class="vrule bot"></i></div>''', 'full', foot=False)
+    page(f'''<div class="divider"><img src="{IMG}woman-tablet.jpg" alt="">
+      <div class="div-text"><i class="vrule top"></i><p>{t('Verbind strategie, tools en teams tot <b>één groeimotor</b>.', 'Connect strategy, tools and teams into <b>one growth engine</b>.')}</p><i class="vrule bot"></i></div></div>''', 'full', foot=False)
 
     # ------------------------------------------------------------------ 4 introduction
     page(head(t('Inleiding', 'Introduction'), t('Waarom een systeem het wint van losse acties', 'Why a system beats loose actions')) + f'''
@@ -119,7 +121,7 @@ def build(lang):
         <p>{t('GEO in elke fase, cijfers uit de B2B GEO Index, een 25-puntencheck met AI-zichtbaarheid en een ROI-rekenhulp.', 'GEO in every phase, figures from the B2B GEO Index, a 25-point check that includes AI visibility, and an ROI calculator.')}</p></div>
       </div>
     </div>
-    <div class="band" style="background-image:url({IMG}team-lamps.jpg)"></div>
+    {pics("team-lamps","duo-sitting")}
     ''' + src(t('Bron: Forrester, The State of Business Buying 2026.', 'Source: Forrester, The State of Business Buying 2026.')))
 
     # ------------------------------------------------------------------ 5 chapter 1
@@ -269,7 +271,7 @@ def build(lang):
     page(head(t('Hoofdstuk 04', 'Chapter 04'), t('De uitvoering', 'Execution'), t('Verbinden is het zenuwstelsel van je groeimotor. Zo maak je van een plan een systeem dat zelf loopt.', 'Integration is the nervous system of your growth engine. This is how a plan becomes a system that runs itself.'))
          + f'<p class="lead">{t("Losse tools geven gemiste signalen. Losse teams geven andere prioriteiten. Losse data geeft slechte beslissingen. Met deze zes bouwstenen krijgt de juiste persoon de juiste boodschap op het juiste moment, automatisch.", "Loose tools mean missed signals. Loose teams mean different priorities. Loose data means poor decisions. With these six building blocks the right person gets the right message at the right moment, automatically.")}</p>'
          + ''.join(blk(i + 1, *b) for i, b in enumerate(blocks))
-         + f'<div class="band short" style="background-image:url({IMG}team-laptops.jpg)"></div>')
+         + f'{pics("team-laptops","duo-women")}')
 
     # ------------------------------------------------------------------ 10 chapter 4: stack (2) + sprint
     blocks2 = [
@@ -360,7 +362,7 @@ def build(lang):
         <p>{t('Komt de CFO pas laat in beeld, geef dan eerder ROI-duidelijkheid: een rekenhulp en opvolgmails die over geld gaan, niet over features.', 'If the CFO only shows up late, give ROI clarity earlier: a calculator and follow-up emails about money, not features.')}</p>
         <p><b>{t('Waarom dit werkt:', 'Why this works:')}</b> {t('het juiste inzicht plus slimme uitvoering geeft minder frictie en meer deals.', 'the right insight plus smart execution means less friction and more deals.')}</p></div>
     </div>
-    <div class="band" style="background-image:url({IMG}team-notes.jpg)"></div>''')
+    {pics("team-notes","team-board")}''')
 
     # ------------------------------------------------------------------ 13 chapter 6: distribution (1)
     page(head(t('Hoofdstuk 06', 'Chapter 06'), t('Distributie', 'Distribution'), t('Schaalbare content. Slimmere gesprekken. Vaste vraag naar je diensten.', 'Scalable content. Smarter conversations. Steady demand.')) + f'''
@@ -386,7 +388,7 @@ def build(lang):
         {ul([t('Stel 1 of 2 belangrijke vragen', 'Ask 1 or 2 key questions'), t('Geef punten aan de antwoorden', 'Score the answers'), t('Stuur de beste leads direct naar sales', 'Send the best leads straight to sales'),
              t('Label de chat altijd als AI-assistent', 'Always label the chat as an AI assistant')])}</div>
     </div>
-    <div class="band" style="background-image:url({IMG}duo-men.jpg)"></div>''')
+    {pics("duo-men","team-laptops")}''')
 
     # ------------------------------------------------------------------ 14 chapter 6: distribution (2)
     page(head(t('Hoofdstuk 06', 'Chapter 06'), t('Distributie', 'Distribution')) + f'''
@@ -410,7 +412,7 @@ def build(lang):
              t('Podcasts, LinkedIn-artikelen en gastblogs', 'Podcasts, LinkedIn articles and guest posts'), t('Eigen onderzoek dat anderen overnemen', 'Your own research that others pick up')])}
         <p><b>{t('Meet het:', 'Measure it:')}</b> {t('stel elke maand dezelfde koopvragen aan AI en kijk of je vaker genoemd wordt. In de B2B GEO Index zie je de bronnen per sector.', 'ask AI the same buyer questions every month and check if you get named more often. The B2B GEO Index shows the sources per sector.')}</p></div>
     </div>
-    <div class="band" style="background-image:url({IMG}team-teal.jpg)"></div>''')
+    {pics("team-teal","duo-women")}''')
 
     # ------------------------------------------------------------------ 15 quick-start checklist
     qs = [
@@ -430,7 +432,7 @@ def build(lang):
       <div class="r4">{''.join(f'<div><b>{a}</b><p>{b}</p></div>' for a, b in [
         (t('Warme leads', 'Warm leads'), t('direct herkend en opgevolgd', 'spotted and followed up right away')), (t('Persoonlijk', 'Personal'), t('op schaal, zonder extra mensen', 'at scale, without extra people')),
         (t('Genoemd in AI', 'Named in AI'), t('vaker in de antwoorden die kopers lezen', 'more often in the answers buyers read')), (t('Voorspelbaar', 'Predictable'), t('ROI uit processen die zelf lopen', 'ROI from processes that run themselves'))])}</div></div>
-    <div class="band" style="background-image:url({IMG}duo-sitting.jpg)"></div>''')
+    {pics("woman-tablet","duo-sitting")}''')
 
     # ------------------------------------------------------------------ 16 chapter 7: retain
     ret = [
@@ -448,7 +450,7 @@ def build(lang):
     <div class="ret">{''.join(f'<div class="rt"><b>{i+1}</b><h4>{a}</h4><p>{b}</p></div>' for i, (a, b) in enumerate(ret))}</div>
     <div class="note"><h4>{t('Samengevat', 'In short')}</h4><p>{t('Retentie gaat niet alleen over loyaliteit. Het is je hefboom: elke mail, functie en gesprek levert waarde en versterkt de relatie. Wat je test, groeit.',
         'Retention is not only about loyalty. It is your lever: every email, feature and conversation delivers value and strengthens the relationship. What you test, compounds.')}</p></div>
-    <div class="band short" style="background-image:url({IMG}team-board.jpg)"></div>''')
+    {pics("team-lamps","team-board")}''')
 
     # ------------------------------------------------------------------ 17 ROI calculator
     D = (lambda s: s) if not nl else (lambda s: s.replace(',', 'X').replace('.', ',').replace('X', '.'))
@@ -482,7 +484,7 @@ def build(lang):
         <div class="nx"><b>3</b><div><h3>Boardroom Quickscan</h3><p>{t('15 minuten met Ben: waar zit jouw snelste groei, in Google, LinkedIn en AI?', '15 minutes with Ben: where is your fastest growth, in Google, LinkedIn and AI?')}</p><span>{U['qs']}</span></div></div>
         <div class="contact"><b>boomingventure.com</b><br>info@boomingventure.com<br>{t('Rotterdam', 'Rotterdam, the Netherlands')}</div>
       </div>
-      <div class="end-r"><div class="photo" style="background-image:url({IMG}duo-folders.jpg)"></div>
+      <div class="end-r"><img class="photo" src="{IMG}duo-folders.jpg" alt="">
         <div class="meta"><p>{t('Auteur', 'Author')}: Ben Verschuur</p><p>{t('Versie', 'Version')}: 2.0</p><p>{t('Datum', 'Date')}: {t('december 2026', 'December 2026')}</p></div>
         <div class="srcs"><h4>{t('Bronnen', 'Sources')}</h4>
           <p>Forrester, The State of Business Buying 2026</p><p>{t('B2B GEO Index, meting van 1 december 2026', 'B2B GEO Index, measurement of 1 December 2026')}</p>

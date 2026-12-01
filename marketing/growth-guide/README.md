@@ -2,8 +2,8 @@
 
 Twee PDF's (18 pagina's, A4) voor de download op de site en in de Brevo-flows.
 
-- Groeistrategiegids-UNIFY-2.0-Booming-Venture.pdf (NL)
-- Growth-Strategy-Guide-UNIFY-2.0-Booming-Venture.pdf (EN)
+- Groeistrategiegids-UNIFY-Framework-2.0.pdf (NL)
+- Growth-Strategy-Guide-UNIFY-Framework-2.0.pdf (EN)
 
 Opnieuw bouwen:
 
