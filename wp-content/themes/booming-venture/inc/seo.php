@@ -65,7 +65,7 @@ function bv_schema_identity_nodes(): array {
 			'https://www.linkedin.com/company/booming-venture/',
 			/* Add Wikipedia, Wikidata, Crunchbase, GitHub, X/Twitter when they exist. */
 		] ),
-		'knowsAbout'    => [ 'AI marketing', 'Performance marketing', 'Conversion rate optimization', 'Growth strategy', 'Marketing automation', 'B2B SaaS growth' ],
+		'knowsAbout'    => [ 'AI marketing', 'Performance marketing', 'Conversion rate optimization', 'Growth strategy', 'Marketing automation', 'B2B growth marketing' ],
 		'areaServed'    => [
 			[ '@type' => 'Country', 'name' => 'Netherlands' ],
 			[ '@type' => 'AdministrativeArea', 'name' => 'European Union' ],
@@ -85,7 +85,7 @@ function bv_schema_identity_nodes(): array {
 		'givenName'     => 'Ben',
 		'familyName'    => 'Verschuur',
 		'jobTitle'      => 'Founder and AI Marketing Strategist',
-		'description'   => 'Ben Verschuur is the founder of Booming Venture and a hands-on AI marketing strategist based in Rotterdam, the Netherlands. He helps premium brands and B2B SaaS companies turn AI into a working operating system for growth, with 15+ years of experience leading performance and growth marketing at Zeelander Yachts, DPDK Digital Agency, Knab, Aegon, and Hallmark Cards.',
+		'description'   => 'Ben Verschuur is the founder of Booming Venture and a hands-on AI marketing strategist based in Rotterdam, the Netherlands. He helps B2B companies and premium brands turn AI into a working operating system for growth, with 15+ years of experience leading performance and growth marketing at Zeelander Yachts, DPDK Digital Agency, Knab, Aegon, and Hallmark Cards.',
 		'url'           => $site_url . 'about/',
 		'image'         => $site_url . 'wp-content/uploads/2026/05/Ben.png',
 		'nationality'   => [ '@type' => 'Country', 'name' => 'Netherlands' ],
@@ -102,7 +102,7 @@ function bv_schema_identity_nodes(): array {
 		'knowsAbout'    => [
 			'AI marketing', 'Enterprise AI', 'AI Governance', 'AI Agents',
 			'Performance marketing', 'Growth marketing', 'Conversion rate optimization',
-			'Marketing automation', 'Generative Engine Optimization', 'B2B SaaS growth',
+			'Marketing automation', 'Generative Engine Optimization', 'B2B growth marketing',
 			'Premium brand strategy', 'EU AI Act compliance',
 		],
 		'hasOccupation' => [

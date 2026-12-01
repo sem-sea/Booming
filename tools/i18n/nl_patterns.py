@@ -9,7 +9,7 @@ Funnel Leak Calculator, ROI Forecaster).
 NL = [
     # 0 hero
     'AI-gedreven<br>B2B-marketing<br><span class="bv-gradient-text">en GEO.</span>',
-    'Booming Venture uit Rotterdam helpt B2B SaaS- en scale-upteams pipeline te winnen uit Google, LinkedIn en AI-antwoordmachines zoals ChatGPT en Perplexity. Strategie, uitvoering en meting in één team. <strong>Performance. Personality. Powered by AI.</strong>',
+    'Booming Venture uit Rotterdam helpt B2B-bedrijven aan meer klanten uit Google, LinkedIn en AI-antwoordmachines zoals ChatGPT en Perplexity. Strategie, uitvoering en meting in één team. <strong>Performance. Personality. Powered by AI.</strong>',
     'Download onze gratis groeistrategiegids',
     'De frameworks, templates en checklists die we in klantwerk gebruiken.',
     'Direct toepasbare groeistrategieën',
@@ -143,7 +143,7 @@ NL = [
     'Oprichter en hands-on AI-strateeg',
     'Ben Verschuur',
     '<span itemprop="jobTitle">Oprichter van Booming Venture</span> , gevestigd in <span itemprop="homeLocation" itemscope itemtype="https://schema.org/Place"><span itemprop="name">Rotterdam, Nederland</span></span>.',
-    '<strong>Ben Verschuur is hands-on AI-marketingstrateeg en oprichter van Booming Venture.</strong> Hij helpt premiummerken en B2B SaaS-bedrijven om AI van een modewoord te veranderen in een werkend besturingssysteem voor groei. Zijn aanpak: strategie eerst, eerlijk meten en het merk beschermen. Geen AI-gimmicks, geen ijdelheidsmetrics, geen gekopieerde playbooks.',
+    '<strong>Ben Verschuur is hands-on AI-marketingstrateeg en oprichter van Booming Venture.</strong> Hij helpt B2B-bedrijven en premiummerken om AI van een modewoord te veranderen in een werkend besturingssysteem voor groei. Zijn aanpak: strategie eerst, eerlijk meten en het merk beschermen. Geen AI-gimmicks, geen ijdelheidsmetrics, geen gekopieerde playbooks.',
     'In meer dan 15 jaar digitale groei leidde Ben performance- en growthmarketing voor enkele van de bekendste namen in Nederland. Hij was <strong>Director of Marketing bij Zeelander Yachts</strong> (2023 tot 2024), waar hij de Zeelander 8 lanceerde en het merk opbouwde in de internationale jachtmarkt. Daarvoor was hij <strong>Head of Performance &amp; Growth Marketing bij DPDK Digital Agency</strong> (2020 tot 2022), waar hij data- en performanceteams leidde voor B2B- en B2C-klanten. Van 2014 tot 2020 stuurde hij digitale sales en growthmarketing aan bij <strong>Knab en Aegon Bank</strong>, met leadgeneratie, CRO en predictive modelling voor beleggings-, bank- en pensioenproducten. Eerder beheerde hij digitale marketing en webanalytics in Europa voor <strong>Hallmark Cards</strong> (NL, BE, DE).',
     # 120
     'Vandaag bouwt Ben Booming Venture op drie pijlers: <em>Performance</em> (meetbare uitkomsten, geen ijdelheidsmetrics), <em>Personality</em> (creatie die converteert en raakt) en <em>Powered by AI</em> (automatisering, ondersteuning en versnelling). Hij richtte ook <a href="https://verantwoordai.nl/" rel="noopener" target="_blank" itemprop="sameAs">VerantwoordAI</a> op, dat EU AI Act-compliance en AI-governance vertaalt naar praktische werkwijzen voor teams, en <strong>PromptingPro</strong>, een programma dat AI betrouwbaar en voorspelbaar maakt voor professionals zonder technische achtergrond. Hij heeft een <span itemprop="alumniOf" itemscope itemtype="https://schema.org/EducationalOrganization"><span itemprop="name">MSc en BSc in Economie en Bedrijfskunde van de Erasmus Universiteit Rotterdam</span></span>.',

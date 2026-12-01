@@ -28,7 +28,7 @@ CONTENT = ROOT / "wp-content/themes/booming-venture/import/content.json"
 PAGES = {
     "home": (7, "nl", "Home", "page-home-nl",
              "B2B-marketing- en GEO-bureau in Rotterdam | Booming Venture",
-             "Booming Venture helpt B2B SaaS en scale-ups aan pipeline uit Google, LinkedIn en AI-zoekmachines zoals ChatGPT. Strategie en uitvoering vanuit Rotterdam."),
+             "Booming Venture helpt B2B-bedrijven aan meer klanten uit Google, LinkedIn en AI-zoekmachines zoals ChatGPT. Strategie en uitvoering vanuit Rotterdam."),
     "about": (8, "over-ons", "Over ons", "",
               "Over Booming Venture en oprichter Ben Verschuur",
               "Booming Venture is een marketingadviesbureau in Rotterdam, opgericht door Ben Verschuur, met 15+ jaar ervaring in performance marketing en werk met AI."),

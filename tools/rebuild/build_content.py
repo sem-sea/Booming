@@ -41,7 +41,7 @@ CATEGORIES = {
         "Practical AI for marketing teams: agents, content engines, team structure and the tools that pay back. "
         "Real use cases, cost breakdowns and where a human still needs to be in the loop."),
     "b2b-marketing": ("B2B Marketing",
-        "Demand generation for B2B SaaS and scale-ups: pipeline, buyer journeys, ABM, sales enablement and the metrics boards ask for."),
+        "Demand generation for B2B companies: pipeline, buyer journeys, ABM, sales enablement and the metrics boards ask for."),
     "paid-advertising": ("Paid Advertising",
         "LinkedIn, Meta, Google, Reddit and Perplexity ads compared on cost per lead, pipeline and creative. "
         "Benchmarks and setups for B2B and premium D2C budgets."),
@@ -109,7 +109,7 @@ def pick_category(title: str, old_slug: str) -> str:
 # ---------------------------------------------------------------- page SEO
 PAGE_SEO = {
     "home": ("B2B Marketing and GEO Agency in Rotterdam | Booming Venture",
-             "Booming Venture helps B2B SaaS and scale-ups win pipeline from Google, LinkedIn and AI search like ChatGPT. Strategy and execution from Rotterdam."),
+             "Booming Venture helps B2B companies win more clients from Google, LinkedIn and AI search like ChatGPT. Strategy and execution from Rotterdam."),
     "about": ("About Booming Venture and founder Ben Verschuur",
               "Booming Venture is a Rotterdam marketing consultancy founded by Ben Verschuur, with 15+ years in performance marketing and hands-on AI adoption work."),
     "services": ("Services: AI Marketing, GEO and Growth | Booming Venture",

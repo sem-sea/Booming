@@ -21,7 +21,7 @@
 			<!-- /wp:heading -->
 
 			<!-- wp:paragraph {"fontSize":"xl","textColor":"contrast-2","style":{"typography":{"lineHeight":"1.6"}}} -->
-			<p class="has-contrast-2-color has-text-color has-xl-font-size" style="line-height:1.6">Booming Venture, based in Rotterdam, helps B2B SaaS and scale-up teams win pipeline from Google, LinkedIn and AI answer engines like ChatGPT and Perplexity. Strategy, execution and measurement in one team. <strong>Performance. Personality. Powered by AI.</strong></p>
+			<p class="has-contrast-2-color has-text-color has-xl-font-size" style="line-height:1.6">Booming Venture, based in Rotterdam, helps B2B companies win more clients from Google, LinkedIn and AI answer engines like ChatGPT and Perplexity. Strategy, execution and measurement in one team. <strong>Performance. Personality. Powered by AI.</strong></p>
 			<!-- /wp:paragraph -->
 
 			<!-- wp:group {"className":"bv-hero-form","style":{"spacing":{"padding":{"top":"var:preset|spacing|30","right":"var:preset|spacing|40","bottom":"var:preset|spacing|30","left":"var:preset|spacing|40"}},"border":{"radius":"1rem","width":"1px","color":"var:preset|color|booming-100"},"shadow":"var:preset|shadow|lg"},"backgroundColor":"base","layout":{"type":"constrained"}} -->
