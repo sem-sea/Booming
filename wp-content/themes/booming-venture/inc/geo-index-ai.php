@@ -448,6 +448,38 @@ function bv_gi_ai_ask( string $prompt, array $engines, int $timeout = 55 ): arra
 	return $out;
 }
 
+/**
+ * Send several prompts to all active engines in one go (1.30.1).
+ * $prompts = [ key => prompt ]. Returns [ key => [ engine => answer ] ].
+ * All requests run side by side, so a batch of five questions takes about as
+ * long as the slowest single answer.
+ */
+function bv_gi_ai_ask_many( array $prompts, array $engines, int $timeout = 55 ): array {
+	$class = class_exists( '\WpOrg\Requests\Requests' ) ? '\WpOrg\Requests\Requests' : ( class_exists( 'Requests' ) ? 'Requests' : '' );
+	$out   = [];
+	if ( ! $class ) {
+		foreach ( $prompts as $k => $p ) {
+			$out[ $k ] = bv_gi_ai_ask( $p, $engines, $timeout );
+		}
+		return $out;
+	}
+	$reqs = [];
+	foreach ( $prompts as $k => $p ) {
+		foreach ( $engines as $e ) {
+			$reqs[ $k . '|' . $e ] = bv_gi_ai_request( $e, $p );
+		}
+	}
+	$responses = $reqs ? $class::request_multiple( $reqs, [ 'timeout' => $timeout, 'connect_timeout' => 10, 'useragent' => BV_GI_UA, 'max_bytes' => 3000000 ] ) : [];
+	foreach ( $reqs as $id => $unused ) {
+		[ $k, $e ] = explode( '|', (string) $id, 2 );
+		$res       = $responses[ $id ] ?? null;
+		$out[ $k ][ $e ] = ( is_object( $res ) && isset( $res->status_code ) )
+			? bv_gi_ai_parse( (int) $res->status_code, (string) $res->body )
+			: [ 'ok' => false, 'text' => '', 'urls' => [], 'error' => is_object( $res ) && method_exists( $res, 'getMessage' ) ? $res->getMessage() : 'request failed' ];
+	}
+	return $out;
+}
+
 function bv_gi_ai_parse( int $code, string $body ): array {
 	$json = json_decode( $body, true );
 	if ( $code < 200 || $code >= 300 || ! is_array( $json ) ) {
@@ -665,19 +697,59 @@ function bv_gi_ai_next_round( array &$work ): array {
 }
 
 /*
- * Up to three questions per run (1.24.0), each started only within the
- * first 30 seconds, so a run stays inside the host's time limit. The run
- * plans a safety event before it asks anything, so a host that stops a long
- * request loses at most the question in progress and the chain keeps going.
- * Totals are saved after every question.
+ * Batch runner (1.30.1). Each run asks up to five questions side by side
+ * (every question to every active assistant at once), counts the answers,
+ * and then starts the next run itself through a background request to the
+ * site, so a measurement no longer waits for visitors to trigger WP-Cron.
+ * WP-Cron (5 seconds later) and the watchdog stay as the safety net.
+ * A run that is stopped halfway loses nothing: questions leave the queue
+ * only after their answers are counted, and the safety event re-runs them.
  */
-add_action( 'bv_gi_ai_batch', static function () {
+function bv_gi_ai_parallel(): int {
+	return max( 1, min( 8, (int) apply_filters( 'bv_gi_ai_parallel', 5 ) ) );
+}
+
+/** Secret for the background chain request, so outsiders cannot start runs. */
+function bv_gi_ai_chain_key(): string {
+	$k = (string) get_option( 'bv_gi_ai_chain_key', '' );
+	if ( strlen( $k ) < 32 ) {
+		$k = wp_generate_password( 40, false, false );
+		update_option( 'bv_gi_ai_chain_key', $k, false );
+	}
+	return $k;
+}
+
+/** Start the next run in a new request right away, without waiting for it. */
+function bv_gi_ai_chain(): void {
+	wp_remote_post( rest_url( 'bv/v1/geo-ai-tick' ), [
+		'timeout'   => 0.01,
+		'blocking'  => false,
+		'sslverify' => false,
+		'body'      => [ 'k' => bv_gi_ai_chain_key() ],
+	] );
+}
+
+add_action( 'rest_api_init', static function () {
+	register_rest_route( 'bv/v1', '/geo-ai-tick', [
+		'methods'             => 'POST',
+		'permission_callback' => static fn( WP_REST_Request $r ) => hash_equals( bv_gi_ai_chain_key(), (string) $r->get_param( 'k' ) ),
+		'callback'            => static function () {
+			ignore_user_abort( true );
+			if ( get_option( 'bv_gi_ai_queue' ) ) {
+				bv_gi_ai_run_batch();
+			}
+			return rest_ensure_response( [ 'ok' => true ] );
+		},
+	] );
+} );
+
+function bv_gi_ai_run_batch(): void {
 	if ( get_transient( 'bv_gi_ai_lock' ) ) {
 		return;
 	}
-	set_transient( 'bv_gi_ai_lock', 1, 2 * MINUTE_IN_SECONDS );
+	set_transient( 'bv_gi_ai_lock', 1, 3 * MINUTE_IN_SECONDS );
 	if ( function_exists( 'set_time_limit' ) ) {
-		@set_time_limit( 120 ); // phpcs:ignore
+		@set_time_limit( 150 ); // phpcs:ignore
 	}
 	$t0     = time();
 	$active = bv_gi_ai_active();
@@ -715,65 +787,84 @@ add_action( 'bv_gi_ai_batch', static function () {
 
 	if ( $queue ) {
 		wp_clear_scheduled_hook( 'bv_gi_ai_batch' );
-		wp_schedule_single_event( time() + 3 * MINUTE_IN_SECONDS, 'bv_gi_ai_batch' ); // safety net if this request is stopped
+		wp_schedule_single_event( time() + 4 * MINUTE_IN_SECONDS, 'bv_gi_ai_batch' ); // safety net if this request is stopped
 	}
 	$src     = (array) get_option( 'bv_gi_ai_work_src', [] );
 	$samples = (array) get_option( 'bv_gi_ai_work_samples', [] );
 	$sent_on = ! empty( bv_gi_ai_settings()['sentiment'] );
-	$done    = 0;
-	while ( $queue && $done < 3 && time() - $t0 < 30 ) {
-		$item = array_shift( $queue );
-		$list = (string) $item[0];
-		$cat  = (string) $item[1];
-		$v    = (int) ( $item[2] ?? 0 );
-		$r    = (int) ( $item[3] ?? 0 );
-		$ask  = array_values( array_filter( $engines, static fn( $e ) => bv_gi_ai_used( $e ) < $cap ) );
-		if ( ! $ask ) {
-			array_unshift( $queue, $item ); // the cap was reached during this run: the next run waits a day
-			break;
+
+	/* Up to five questions, as far as every assistant still has room under the monthly cap. */
+	$ask = array_values( array_filter( $engines, static fn( $e ) => bv_gi_ai_used( $e ) < $cap ) );
+	$room = $ask ? min( array_map( static fn( $e ) => $cap - bv_gi_ai_used( $e ), $ask ) ) : 0;
+	$take = array_slice( $queue, 0, max( 0, min( bv_gi_ai_parallel(), $room ) ) );
+	if ( $take ) {
+		$prompts = [];
+		$labels  = [];
+		foreach ( $take as $i => $item ) {
+			$prompts[ $i ] = bv_gi_ai_prompt( (string) $item[0], (string) $item[1], (int) ( $item[2] ?? 0 ) );
+			$labels[]      = $item[1] . ' (' . ( 'nl' === $item[0] ? 'NL' : 'EN' ) . ', vraag ' . ( (int) ( $item[2] ?? 0 ) + 1 ) . ', ronde ' . ( (int) ( $item[3] ?? 0 ) + 1 ) . ')';
 		}
-		update_option( 'bv_gi_ai_queue', $queue, false );
-		$prompt          = bv_gi_ai_prompt( $list, $cat, $v );
-		$work['current'] = $cat . ' (' . ( 'nl' === $list ? 'NL' : 'EN' ) . ', vraag ' . ( $v + 1 ) . ', ronde ' . ( $r + 1 ) . ')';
-		update_option( 'bv_gi_ai_work', $work, false ); // the status bar shows the question being asked
-		bv_gi_ai_count( $ask );
-		$answers = bv_gi_ai_ask( $prompt, $ask );
+		$work['current'] = implode( '; ', $labels );
+		update_option( 'bv_gi_ai_work', $work, false ); // the status bar shows the questions being asked
+		foreach ( $take as $unused ) {
+			bv_gi_ai_count( $ask );
+		}
+		$all = bv_gi_ai_ask_many( $prompts, $ask );
 		/* A rate limit or a network hiccup gets one more try for that assistant, within the host's time limit. */
-		$retry = array_keys( array_filter( $answers, static fn( $a ) => ! $a['ok'] && bv_gi_ai_transient( (string) $a['error'] ) ) );
-		if ( $retry && time() - $t0 < 50 ) {
-			sleep( 8 );
-			bv_gi_ai_count( $retry );
-			foreach ( bv_gi_ai_ask( $prompt, $retry, 40 ) as $e => $a ) {
-				$answers[ $e ] = $a;
-			}
-		}
-		$snips = bv_gi_ai_tally( $work, $src, $list, $cat, $answers );
-		if ( $sent_on && $snips && time() - $t0 < 75 ) {
-			$scores = bv_gi_ai_sentiment( array_map( static fn( $x ) => [ $x[2], $x[3] ], $snips ) );
-			bv_gi_ai_apply_sentiment( $work, $snips, $scores );
-			$work['sent_calls'] = (int) ( $work['sent_calls'] ?? 0 ) + 1;
-		}
-		foreach ( $answers as $e => $a ) {
-			if ( 0 === $v && 0 === $r ) {
-				$samples[ $list ][ $cat ][ $e ] = [ 'text' => mb_substr( trim( (string) $a['text'] ), 0, 900 ), 'urls' => array_slice( (array) $a['urls'], 0, 8 ) ];
-			}
-			if ( $a['ok'] ) {
-				$work['ok'][ $e ] = (int) ( $work['ok'][ $e ] ?? 0 ) + 1;
-			} else {
-				$work['errors'][ $e ] = mb_substr( (string) $a['error'], 0, 300 );
-				$work['failed'][ $e ] = (int) ( $work['failed'][ $e ] ?? 0 ) + 1;
-				if ( ! bv_gi_ai_transient( (string) $a['error'] ) ) {
-					$work['hard'][ $e ] = (int) ( $work['hard'][ $e ] ?? 0 ) + 1;
+		$retry = [];
+		foreach ( $all as $i => $answers ) {
+			foreach ( $answers as $e => $a ) {
+				if ( ! $a['ok'] && bv_gi_ai_transient( (string) $a['error'] ) ) {
+					$retry[ $e ][] = $i;
 				}
 			}
 		}
-		$work['prompts'][ $list ][ $cat ][ $v ] = $prompt;
+		if ( $retry && time() - $t0 < 60 ) {
+			sleep( 5 );
+			foreach ( $retry as $e => $ids ) {
+				foreach ( $ids as $unused ) {
+					bv_gi_ai_count( [ $e ] );
+				}
+				$again = bv_gi_ai_ask_many( array_intersect_key( $prompts, array_flip( $ids ) ), [ $e ], 40 );
+				foreach ( $again as $i => $ans ) {
+					$all[ $i ][ $e ] = $ans[ $e ];
+				}
+			}
+		}
+		foreach ( $take as $i => $item ) {
+			$list    = (string) $item[0];
+			$cat     = (string) $item[1];
+			$v       = (int) ( $item[2] ?? 0 );
+			$r       = (int) ( $item[3] ?? 0 );
+			$answers = (array) ( $all[ $i ] ?? [] );
+			$snips   = bv_gi_ai_tally( $work, $src, $list, $cat, $answers );
+			if ( $sent_on && $snips && time() - $t0 < 100 ) {
+				$scores = bv_gi_ai_sentiment( array_map( static fn( $x ) => [ $x[2], $x[3] ], $snips ) );
+				bv_gi_ai_apply_sentiment( $work, $snips, $scores );
+				$work['sent_calls'] = (int) ( $work['sent_calls'] ?? 0 ) + 1;
+			}
+			foreach ( $answers as $e => $a ) {
+				if ( 0 === $v && 0 === $r ) {
+					$samples[ $list ][ $cat ][ $e ] = [ 'text' => mb_substr( trim( (string) $a['text'] ), 0, 900 ), 'urls' => array_slice( (array) $a['urls'], 0, 8 ) ];
+				}
+				if ( $a['ok'] ) {
+					$work['ok'][ $e ] = (int) ( $work['ok'][ $e ] ?? 0 ) + 1;
+				} else {
+					$work['errors'][ $e ] = mb_substr( (string) $a['error'], 0, 300 );
+					$work['failed'][ $e ] = (int) ( $work['failed'][ $e ] ?? 0 ) + 1;
+					if ( ! bv_gi_ai_transient( (string) $a['error'] ) ) {
+						$work['hard'][ $e ] = (int) ( $work['hard'][ $e ] ?? 0 ) + 1;
+					}
+				}
+			}
+			$work['prompts'][ $list ][ $cat ][ $v ] = $prompts[ $i ];
+		}
+		/* Only now do the questions leave the queue, so a stopped run asks them again rather than losing them. */
+		$queue = array_slice( $queue, count( $take ) );
+		update_option( 'bv_gi_ai_queue', $queue, false );
 		update_option( 'bv_gi_ai_work', $work, false );
 		update_option( 'bv_gi_ai_work_src', $src, false );
-		if ( 0 === $v && 0 === $r ) {
-			update_option( 'bv_gi_ai_work_samples', $samples, false );
-		}
-		$done++;
+		update_option( 'bv_gi_ai_work_samples', $samples, false );
 	}
 
 	if ( ! $queue && ! empty( $work['rows'] ) && empty( $work['completed'] ) ) {
@@ -787,15 +878,20 @@ add_action( 'bv_gi_ai_batch', static function () {
 	}
 	delete_transient( 'bv_gi_ai_lock' );
 	if ( $queue ) {
+		$can = $engines && array_filter( $engines, static fn( $e ) => bv_gi_ai_used( $e ) < $cap );
 		wp_clear_scheduled_hook( 'bv_gi_ai_batch' );
-		wp_schedule_single_event( time() + ( $engines && array_filter( $engines, static fn( $e ) => bv_gi_ai_used( $e ) < $cap ) ? 15 : DAY_IN_SECONDS ), 'bv_gi_ai_batch' );
+		wp_schedule_single_event( time() + ( $can ? 5 : DAY_IN_SECONDS ), 'bv_gi_ai_batch' );
+		if ( $can && $take ) {
+			bv_gi_ai_chain();
+		}
 		return;
 	}
 	wp_clear_scheduled_hook( 'bv_gi_ai_batch' );
 	if ( ! empty( $work['rows'] ) && empty( $work['completed'] ) ) {
 		bv_gi_ai_finish( $work, $src, $samples, $active );
 	}
-} );
+}
+add_action( 'bv_gi_ai_batch', 'bv_gi_ai_run_batch' );
 
 /** Publish a finished run: results, sources per sector, sample answers and the monthly history. */
 function bv_gi_ai_finish( array $work, array $src, array $samples, array $active ): void {
