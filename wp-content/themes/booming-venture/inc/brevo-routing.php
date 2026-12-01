@@ -143,6 +143,7 @@ add_filter( 'wpcf7_form_elements', static function ( $html ) {
 		esc_html( $label )
 	);
 
-	$out = preg_replace( '/(<p>\s*<input[^>]*type="submit")/', $box . '$1', $html, 1 );
+	// Before the submit button, with or without a wrapping <p> (autop is off).
+	$out = preg_replace( '/((?:<p>\s*)?<input[^>]*type="submit")/', $box . '$1', $html, 1 );
 	return ( is_string( $out ) && $out !== $html ) ? $out : $html . $box;
 }, 25 );
