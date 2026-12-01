@@ -56,7 +56,6 @@ def build(lang):
       <div class="cover-meta">{t('Versie 2.0 · december 2026', 'Version 2.0 · December 2026')}</div>
     </div>
     <div class="mosaic">
-      <div class="m p" style="grid-area:1/3/2/5"><img src="{IMG}team-notes.jpg" alt=""></div>
       <div class="m teal" style="grid-area:2/2"></div><div class="m p" style="grid-area:2/3/3/5"><img src="{IMG}team-teal.jpg" alt=""></div>
       <div class="m p" style="grid-area:3/1/4/3"><img src="{IMG}duo-women.jpg" alt=""></div>
       <div class="m navy" style="grid-area:3/3"></div><div class="m tri" style="grid-area:3/4"></div>
