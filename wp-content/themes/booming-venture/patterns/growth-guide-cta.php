@@ -74,10 +74,10 @@ $img   = bv_image( 'growth-guide' );
 				<!-- wp:paragraph {"fontSize":"sm","textColor":"muted"} -->
 				<p class="has-muted-color has-text-color has-sm-font-size">Frameworks, templates and real case studies, delivered in one PDF.</p>
 				<!-- /wp:paragraph -->
+				<!-- wp:group {"className":"bv-cf7-slot","layout":{"type":"default"}} -->
+				<div class="wp-block-group bv-cf7-slot"><!-- wp:shortcode -->[contact-form-7 id="e46231e" title="Growth Guide"]<!-- /wp:shortcode --></div>
+				<!-- /wp:group -->
 				<!-- wp:html -->
-				<div class="bv-cf7-slot">
-					<?php echo do_shortcode( '[contact-form-7 id="e46231e" title="Growth Guide"]' ); ?>
-				</div>
 				<form class="bv-form-fallback bv-form-fallback--inline" method="get" action="mailto:info@boomingventure.com?subject=Send%20me%20the%20free%20Growth%20Strategy%20Guide">
 					<label class="bv-form-fallback__label" for="bv-ff-gg">Email address</label>
 					<div class="bv-form-fallback__row">
