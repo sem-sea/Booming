@@ -4,21 +4,21 @@
   "file": "dec/geo-index-december-2026-nl",
   "tag": "B2B GEO Index · december 2026",
   "s0": {
-   "pill": "December 2026",
-   "big": "Welke B2B-bedrijven noemt AI?",
+   "pill": "Eerste uitslag",
+   "big": "In het Engels noemt AI bijna geen Nederlandse bedrijven",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "De nieuwe meting"
+   "teaser": "Wat we zagen"
   },
   "s1": {
    "big": "74%",
-   "txt": "van de bedrijven die AI noemt bij Nederlandse koopvragen is Nederlands. In het Engels: 7%.",
+   "txt": "van de bedrijven die AI noemt is Nederlands, als je in het Nederlands vraagt. In het Engels is dat 7%.",
    "src": "Bron: B2B GEO Index, december 2026",
-   "q": "Schrijf je in de taal van je kopers?"
+   "q": "Schrijf in de taal van je kopers."
   },
   "s2": {
    "h": "",
@@ -29,32 +29,32 @@
   },
   "sa": {
    "h": "Zo meten we",
-   "sub": "Vijf koopvragen per sector, aan vier AI-assistenten, met zoeken aan.",
+   "sub": "Per sector stellen we vier AI-assistenten dezelfde vragen als een inkoper.",
    "eng": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "q": "Een koopvraag uit jouw sector",
+   "q": "Welk bedrijf raad je aan?",
    "you": "Wordt jouw bedrijf genoemd?",
-   "foot": "Elke vraag meerdere keren, met een foutmarge van 95%. Zo zie je alleen echte verschillen."
+   "foot": "Elke vraag stellen we meerdere keren. Zo zie je alleen echte verschillen."
   },
   "s3": {
    "h": "Wat opvalt",
    "checks": [
-    "Een sterke website is geen garantie: 42 bedrijven worden weinig genoemd",
-    "Twee assistenten noemen gemiddeld maar 58% dezelfde bedrijven",
-    "Wikipedia hoort in de meeste sectoren bij de meest aangehaalde bronnen",
-    "90% werd door minstens één assistent genoemd"
+    "Een goede website is niet genoeg: 42 bedrijven worden toch weinig genoemd",
+    "De AI-assistenten zijn het vaak oneens: maar 58% komt overeen",
+    "Bij advocaten komt het antwoord vaak van juristenblog.nl",
+    "Bij adviesbureaus komt het antwoord vaak van consultancy.nl"
    ],
-   "next": "Website en AI-score hangen zwak samen (0,17). Daarom tellen ze allebei mee."
+   "next": "Daarom meten we allebei: hoe vaak AI je noemt, en hoe goed AI je website kan lezen."
   },
   "s4": {
-   "h": "December 2026",
-   "sub": "Gemiddelde GEO-score, Nederlandse lijst",
+   "h": "De score van Nederland",
+   "sub": "Gemiddeld, van 0 tot 100",
    "val": 58,
-   "lh": "Top 3",
+   "lh": "Beste bedrijven",
    "leads": [
     [
      "CM.com",
@@ -69,10 +69,10 @@
      95
     ]
    ],
-   "foot": "GEO-score: AI-vermeldingen en website samen, van 0 tot 100. 200 Nederlandse bedrijven."
+   "foot": "De score: hoe vaak AI je noemt, en hoe goed AI je website kan lezen. 200 Nederlandse bedrijven."
   },
   "s5": {
-   "h": "Hoeveel bedrijven noemt elke assistent?",
+   "h": "Hoeveel bedrijven noemt elke AI?",
    "bars": [
     [
      "Gemini",
@@ -91,18 +91,18 @@
      69
     ]
    ],
-   "foot": "Aandeel van de 200 Nederlandse bedrijven dat minstens één keer genoemd werd."
+   "foot": "Deel van de 200 Nederlandse bedrijven dat minstens één keer genoemd werd."
   },
   "s6": {
    "h": "Bekijk de index",
    "doc": "December 2026",
    "list": [
-    "Check je eigen website gratis",
-    "Download je sectorrapport (PDF)",
-    "Alle cijfers als open data (CSV)"
+    "Gratis check van je website",
+    "Je sectorrapport als PDF",
+    "Alle cijfers als open data"
    ],
    "url": "boomingventure.com/nl/b2b-geo-index",
-   "line": "Elke maand nieuw, op de eerste werkdag."
+   "line": "Elke maand een nieuwe meting."
   }
  },
  {
@@ -110,21 +110,21 @@
   "file": "dec/geo-index-december-2026-en",
   "tag": "B2B GEO Index · December 2026",
   "s0": {
-   "pill": "December 2026",
-   "big": "Which B2B companies does AI name?",
+   "pill": "First results",
+   "big": "Ask AI in English, and Dutch firms almost vanish",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "The new measurement"
+   "teaser": "What we found"
   },
   "s1": {
    "big": "74%",
-   "txt": "of the companies AI names for Dutch buyer questions are Dutch. Ask in English: 7%.",
+   "txt": "of the companies AI names are Dutch when you ask in Dutch. In English: 7%.",
    "src": "Source: B2B GEO Index, December 2026",
-   "q": "Do you write in your buyers' language?"
+   "q": "Write in your buyers' language."
   },
   "s2": {
    "h": "",
@@ -135,32 +135,32 @@
   },
   "sa": {
    "h": "How we measure",
-   "sub": "Five buyer questions per sector, to four AI assistants, with search on.",
+   "sub": "Per sector, we ask four AI assistants the questions a buyer asks.",
    "eng": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "q": "A buyer question from your sector",
+   "q": "Which company do you recommend?",
    "you": "Is your company named?",
-   "foot": "Every question several times, with a 95% margin of error. So you only see real changes."
+   "foot": "We ask every question several times. So you only see real differences."
   },
   "s3": {
    "h": "What stands out",
    "checks": [
-    "A strong website is no guarantee: 50 companies are rarely named",
-    "Two assistants name only 58% of the same companies on average",
-    "Wikipedia is among the most cited sources in most sectors",
-    "90% were named by at least one assistant"
+    "A good website is not enough: 50 companies are still rarely named",
+    "The AI assistants often disagree: only 64% match",
+    "For law firms, the answer often comes from chambers.com",
+    "For chemical companies, over a third of answers use one data site"
    ],
-   "next": "Website and AI scores barely correlate (0.04). That is why both count."
+   "next": "That is why we measure both: how often AI names you, and how well AI can read your website."
   },
   "s4": {
-   "h": "December 2026",
-   "sub": "Average GEO score, international list",
+   "h": "The international score",
+   "sub": "Average, from 0 to 100",
    "val": 57,
-   "lh": "Top 3",
+   "lh": "Top companies",
    "leads": [
     [
      "Atlassian",
@@ -175,10 +175,10 @@
      91
     ]
    ],
-   "foot": "GEO score: AI mentions and website combined, 0 to 100. 200 international companies."
+   "foot": "The score: how often AI names you, and how well AI can read your website. 200 international companies."
   },
   "s5": {
-   "h": "How many companies does each assistant name?",
+   "h": "How many companies does each AI name?",
    "bars": [
     [
      "Claude",
@@ -203,12 +203,12 @@
    "h": "See the index",
    "doc": "December 2026",
    "list": [
-    "Check your own website for free",
-    "Download your sector report (PDF)",
-    "All data as open data (CSV)"
+    "A free check of your website",
+    "Your sector report as a PDF",
+    "All numbers as open data"
    ],
    "url": "boomingventure.com/b2b-geo-index",
-   "line": "Updated every month, on the first working day."
+   "line": "A new measurement every month."
   }
  }
 ]

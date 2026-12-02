@@ -1,10 +1,10 @@
 # Postteksten december 2026
 
-Versie 4 (2 december 2026). Plaatsen op donderdag 3 december.
+Versie 5 (2 december 2026). Plaatsen op donderdag 3 december.
 
 ## NL
 
-Vraag AI in het Nederlands om een zakelijke leverancier en je krijgt vooral Nederlandse bedrijven. Vraag het in het Engels en ze zijn bijna weg.
+Vraag AI in het Nederlands om een leverancier, en je krijgt vooral Nederlandse bedrijven. Vraag het in het Engels, en ze zijn bijna weg.
 
 Van de bedrijven uit onze lijst die AI noemt, is in het Nederlands 74% Nederlands. In het Engels nog maar 7%.
 
@@ -24,7 +24,7 @@ https://boomingventure.com/nl/b2b-geo-index/
 
 ## EN
 
-Ask AI for a business supplier in Dutch and you get mostly Dutch companies. Ask in English and they almost disappear.
+Ask AI for a supplier in Dutch, and you get mostly Dutch companies. Ask in English, and they almost disappear.
 
 Of the companies from our list that AI names, 74% are Dutch when you ask in Dutch. In English, just 7%.
 
