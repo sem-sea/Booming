@@ -5,14 +5,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "IT-diensten",
-   "big": "Vraag AI om een IT-bedrijf. Centric hoor je nooit.",
+   "big": "Vraag AI om een IT-bedrijf.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "0 keer",
@@ -97,14 +98,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Managementadvies",
-   "big": "Vraag AI om een adviesbureau. Je hoort bijna alleen Berenschot.",
+   "big": "Vraag AI om een adviesbureau.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "80%",
@@ -189,14 +191,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Juridische dienstverlening",
-   "big": "Vraag AI om een advocaat. Het antwoord komt van een blog.",
+   "big": "Vraag AI om een advocatenkantoor.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "6 van 12",
@@ -281,14 +284,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Uitzenden en werving",
-   "big": "Vraag AI om een uitzendbureau. Eén site kleurt het antwoord.",
+   "big": "Vraag AI om een uitzendbureau.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "38%",
@@ -373,14 +377,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Software",
-   "big": "Vraag AI om software. Unit4 komt bijna nooit voorbij.",
+   "big": "Vraag AI om software.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "1 van 12",
@@ -465,14 +470,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Reclame en marktonderzoek",
-   "big": "Vraag AI om een bureau. Integron hoor je bijna nooit.",
+   "big": "Vraag AI om een onderzoeksbureau.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "1 van 12",
@@ -557,14 +563,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Verzekeringen",
-   "big": "Vraag AI om een verzekeraar. Nh1816 hoor je nooit.",
+   "big": "Vraag AI om een verzekeraar.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "0 keer",
@@ -649,14 +656,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Machinebouw",
-   "big": "Vraag AI om een machinebouwer. Moba hoor je nooit.",
+   "big": "Vraag AI om een machinebouwer.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "0 van 16",
@@ -741,14 +749,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Telecom",
-   "big": "CM.com staat op 1 van 200 bedrijven. Zo doen ze dat.",
+   "big": "Vraag AI om een telecombedrijf.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "96",
@@ -833,14 +842,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Groothandel",
-   "big": "Vraag AI om een groothandel. Van Leeuwen hoor je nooit.",
+   "big": "Vraag AI om een groothandel.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "0 keer",
@@ -925,14 +935,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Hosting en datacenters",
-   "big": "Vraag AI om hosting. Het antwoord komt van TransIP.",
+   "big": "Vraag AI om een hostingbedrijf.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "17%",
@@ -1017,14 +1028,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Banken en betalingen",
-   "big": "Vraag AI om een betaalprovider. Adyen staat nooit bovenaan.",
+   "big": "Vraag AI om een betaalprovider.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "0 keer",
@@ -1109,14 +1121,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Ingenieurs, testen en keuren",
-   "big": "Vraag AI om een ingenieursbureau. Normec hoor je bijna nooit.",
+   "big": "Vraag AI om een ingenieursbureau.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "12 tegen 1",
@@ -1201,14 +1214,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Transport en logistiek",
-   "big": "Twee even goede websites. AI noemt er maar één.",
+   "big": "Vraag AI om een logistiek bedrijf.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "12 tegen 3",
@@ -1293,14 +1307,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Elektronica en elektrotechniek",
-   "big": "Vraag AI om elektrotechniek. Heliox hoor je nooit.",
+   "big": "Vraag AI om een elektronicabedrijf.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "0 van 16",
@@ -1385,14 +1400,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Chemie",
-   "big": "Vraag AI om een chemiebedrijf. 3 van de 10 hoor je nooit.",
+   "big": "Vraag AI om een chemiebedrijf.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "38%",
@@ -1477,14 +1493,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Vakinformatie en uitgeverijen",
-   "big": "Vraag AI om een vakuitgever. Sdu staat nooit bovenaan.",
+   "big": "Vraag AI om een vakuitgever.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "0 keer",
@@ -1569,14 +1586,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Infrastructuur en waterbouw",
-   "big": "In het Engels noemt AI hier wél Nederlandse bedrijven.",
+   "big": "Vraag AI om een waterbouwer.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "1 op 3",
@@ -1661,14 +1679,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Energie",
-   "big": "In het Engels noemt AI geen Nederlands energiebedrijf.",
+   "big": "Vraag AI om een energiebedrijf.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "0%",
@@ -1753,14 +1772,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Voertuigen, schepen en vliegtuigen",
-   "big": "Damen en VDL staan altijd bovenaan. Dit delen ze.",
+   "big": "Vraag AI om een scheepsbouwer.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat AI zegt"
+   "teaser": "Wat AI zegt",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "16 van 16",
@@ -1845,14 +1865,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Software",
-   "big": "Perfect website. AI still mostly skips monday.com.",
+   "big": "Ask AI for software.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "5 of 12",
@@ -1937,14 +1958,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "IT services",
-   "big": "Ask AI for an IT partner. Cognizant rarely comes up.",
+   "big": "Ask AI for an IT partner.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "2 of 12",
@@ -2029,14 +2051,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Management consulting",
-   "big": "Ask AI for a consultancy. Roland Berger rarely comes up.",
+   "big": "Ask AI for a consultancy.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "3 of 12",
@@ -2121,14 +2144,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Legal services",
-   "big": "Ask AI for a law firm. The answer comes from rankings.",
+   "big": "Ask AI for a law firm.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "5 of 12",
@@ -2213,14 +2237,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Staffing and recruitment",
-   "big": "Ask AI for a recruiter. PageGroup never comes up.",
+   "big": "Ask AI for a recruiter.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "0 of 12",
@@ -2305,14 +2330,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Advertising and market research",
-   "big": "Ask AI for market research. Circana rarely comes up.",
+   "big": "Ask AI for a research agency.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "2 of 12",
@@ -2397,14 +2423,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Hosting and data centers",
-   "big": "Ask AI for hosting. OVHcloud rarely comes up.",
+   "big": "Ask AI for a hosting provider.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "2 of 12",
@@ -2489,14 +2516,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Banking and payments",
-   "big": "Ask AI for payments. Worldline never comes up.",
+   "big": "Ask AI for a payment provider.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "0 of 12",
@@ -2581,14 +2609,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Insurance",
-   "big": "Ask AI for an insurer. AXA never comes up.",
+   "big": "Ask AI for an insurer.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "0 of 12",
@@ -2673,14 +2702,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Professional publishing",
-   "big": "Forrester always shows up. But almost never first.",
+   "big": "Ask AI for a research publisher.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "1 of 12",
@@ -2765,14 +2795,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Telecommunications",
-   "big": "Ask AI for telecom. The big names barely come up.",
+   "big": "Ask AI for a telecom provider.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "0 of 12",
@@ -2857,14 +2888,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Engineering, testing and inspection",
-   "big": "Ask AI for inspection. Bureau Veritas is never first.",
+   "big": "Ask AI for an inspection company.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "0 of 12",
@@ -2949,14 +2981,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Wholesale",
-   "big": "Ask AI for a wholesaler. Würth never comes up.",
+   "big": "Ask AI for a wholesaler.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "0 of 12",
@@ -3041,14 +3074,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Transport and logistics",
-   "big": "Ask AI about logistics. DHL is its top source.",
+   "big": "Ask AI for a logistics partner.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "19%",
@@ -3133,14 +3167,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Machinery",
-   "big": "Lam Research always comes up. But never first.",
+   "big": "Ask AI for a machine maker.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "0 of 12",
@@ -3225,14 +3260,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Electronics and electrical equipment",
-   "big": "Texas Instruments always comes up. But never first.",
+   "big": "Ask AI for a chip maker.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "0 of 12",
@@ -3317,14 +3353,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Energy",
-   "big": "Ask AI for energy. Half our list never comes up.",
+   "big": "Ask AI for an energy company.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "5 of 10",
@@ -3409,14 +3446,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Chemicals",
-   "big": "Ask AI about chemicals. One data site shapes the answer.",
+   "big": "Ask AI for a chemical supplier.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "38%",
@@ -3501,14 +3539,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Vehicles, ships and aircraft",
-   "big": "Ask AI for an aircraft maker. Airbus wins every time.",
+   "big": "Ask AI for an aircraft maker.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "12 of 12",
@@ -3593,14 +3632,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Civil engineering",
-   "big": "Ask AI for a builder. Strabag never comes up.",
+   "big": "Ask AI for a construction firm.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What AI says"
+   "teaser": "What AI says",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "0 of 12",

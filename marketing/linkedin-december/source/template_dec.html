@@ -21,6 +21,8 @@ h2{font-family:SG;font-weight:700;font-size:58px;line-height:1.05;letter-spacing
 #s0 .main{flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:10px}
 #s0 .pill{align-self:flex-start;font-family:SG;font-weight:600;font-size:28px;padding:10px 22px;border-radius:999px;border:2px solid rgba(56,189,248,.55);color:#7dd3fc;background:rgba(56,189,248,.08)}
 #s0 .big{font-family:SG;font-weight:700;font-size:104px;line-height:1.0;letter-spacing:-.025em;margin-top:28px;transform-origin:0 50%}
+#s0 .ask{font-family:SG;font-weight:600;font-size:62px;line-height:1.1;letter-spacing:-.015em;color:#fff;margin-top:22px}
+#s0 .ask:empty{display:none}
 #s0 .chips{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
 #s0 .chips span{font-family:SG;font-weight:600;font-size:30px;padding:12px 22px;border-radius:16px;background:var(--glass);border:1px solid var(--line)}
 #s0 .teaser{display:flex;align-items:center;gap:16px;font-family:SG;font-weight:600;font-size:30px;color:var(--soft)}
@@ -100,7 +102,7 @@ h2{font-family:SG;font-weight:700;font-size:58px;line-height:1.05;letter-spacing
 </style></head><body>
 <div class="bg"></div><div class="grid"></div>
 <div class="top"><div class="wm"><i></i>BOOMING VENTURE</div><div class="tag" id="tag"></div></div>
-<section class="scene" id="s0"><div class="main"><div class="pill" id="s0pill"></div><div class="big gt" id="s0big"></div><div class="chips" id="s0chips"></div></div>
+<section class="scene" id="s0"><div class="main"><div class="pill" id="s0pill"></div><div class="big gt" id="s0big"></div><div class="ask" id="s0ask"></div><div class="chips" id="s0chips"></div></div>
  <div class="teaser a" data-in="0.6"><span id="s0teaser"></span><i>&#8594;</i></div></section>
 <section class="scene" id="s1"><div class="big gt a" data-in="0.05" id="s1big"></div><div class="txt a" data-in="0.25" id="s1txt"></div><div class="src a" data-in="0.4" id="s1src"></div><div class="q a" data-in="1.0" id="s1q"></div></section>
 <section class="scene" id="s2"><h2 class="a" data-in="0" id="s2h"></h2><div class="sub a" data-in="0.1" id="s2sub"></div>
@@ -131,7 +133,7 @@ function on(id){document.querySelectorAll('.scene').forEach(function(s){s.classL
 function txt(id,v){$(id).textContent=v}
 function setup(j){
  J=j; txt('tag',j.tag);
- txt('s0pill',j.s0.pill); txt('s0big',j.s0.big); txt('s0teaser',j.s0.teaser);
+ txt('s0pill',j.s0.pill); txt('s0big',j.s0.big); txt('s0ask',j.s0.ask||''); txt('s0teaser',j.s0.teaser);
  $('s0chips').innerHTML=j.s0.chips.map(function(c,i){return '<span class="b" data-in="'+(0.12+i*0.1)+'"></span>'}).join('');
  $('s0chips').querySelectorAll('span').forEach(function(e,i){e.textContent=j.s0.chips[i]});
  txt('s1big',j.s1.big); txt('s1txt',j.s1.txt); txt('s1src',j.s1.src); txt('s1q',j.s1.q);
@@ -158,7 +160,7 @@ function draw(id,t,D,outro){
  var sc=$(id), end=0, po=outro?eo(cl((t-(D-OUT))/OUT)):0;
  sc.querySelectorAll('.a').forEach(function(el){var d=+el.getAttribute('data-in'); end=Math.max(end,d+0.55); var p=eo(cl((t-d)/0.55)); el.style.opacity=(p*(1-po)).toFixed(3); el.style.transform='translateY('+((1-p)*40-po*30).toFixed(1)+'px)';});
  if(id==='s0'){var p=cl(t/0.4); end=Math.max(end,0.4); $('s0big').style.transform='scale('+(1.06-0.06*eb(p)).toFixed(4)+') translateY('+(-po*30).toFixed(1)+'px)';
-  ['s0pill','s0big','s0chips'].forEach(function(x){$(x).style.opacity=(1-po).toFixed(3)});
+  ['s0pill','s0big','s0ask','s0chips'].forEach(function(x){$(x).style.opacity=(1-po).toFixed(3)});
   sc.querySelectorAll('.b').forEach(function(el){var d=+el.dataset.in;end=Math.max(end,d+0.35);el.style.transform='scale('+eb(cl((t-d)/0.35)).toFixed(3)+')';el.style.opacity=(cl((t-d)/0.15)*(1-po)).toFixed(3)});}
  if(id==='s2'){sc.querySelectorAll('.grid20 i').forEach(function(el){var d=+el.dataset.t;end=Math.max(end,d+0.25);var q=cl((t-d)/0.25);el.style.opacity=q.toFixed(3);el.style.transform='scale('+(0.4+0.6*eo(q)).toFixed(3)+')'});}
  if(id==='s4'){var p=eo(cl((t-0.3)/1.3)); end=Math.max(end,1.6); $('arc').setAttribute('stroke-dashoffset',(1030.4*(1-J.s4.val/100*p)).toFixed(1)); $('s4val').textContent=Math.round(J.s4.val*p);}

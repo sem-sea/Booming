@@ -5,14 +5,15 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Eerste uitslag",
-   "big": "In het Engels noemt AI bijna geen Nederlandse bedrijven",
+   "big": "Vraag AI om een leverancier.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "Wat we zagen"
+   "teaser": "Wat we zagen",
+   "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
    "big": "74%",
@@ -111,14 +112,15 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "First results",
-   "big": "Ask AI in English, and Dutch firms almost vanish",
+   "big": "Ask AI for a supplier.",
    "chips": [
     "ChatGPT",
     "Claude",
     "Gemini",
     "Perplexity"
    ],
-   "teaser": "What we found"
+   "teaser": "What we found",
+   "ask": "Does your company show up?"
   },
   "s1": {
    "big": "74%",

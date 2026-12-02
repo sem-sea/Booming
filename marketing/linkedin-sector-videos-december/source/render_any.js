@@ -6,6 +6,7 @@ const fs = require('fs'), path = require('path');
 const [jobsFile, spec, music, outdir] = process.argv.slice(2);
 const jobs = JSON.parse(fs.readFileSync(jobsFile, 'utf8'));
 const only = process.env.ONLY ? new RegExp(process.env.ONLY) : null;
+const scenesOnly = process.env.SCENES ? process.env.SCENES.split(',') : null;
 const FPS = 30;
 const SC = spec.split(',').map(x => { const [id, d, last] = x.split(':'); return [id, +d, !last]; });
 const TOT = SC.reduce((a, s) => a + s[1], 0);
@@ -34,6 +35,7 @@ function write(p, buf) { return new Promise(r => p.stdin.write(buf) ? r() : p.st
     let off = 0, shots = 0; const files = [];
     for (const [id, D, outro] of SC) {
       const f = path.join(parts, id + '.mp4');
+      if (scenesOnly && !scenesOnly.includes(id) && fs.existsSync(f)) { files.push(f); off += D; continue; }
       const e = enc(f, off.toFixed(4));
       const n = Math.round(D * FPS);
       const end = await page.evaluate(([id, D, o]) => draw(id, 0, D, o), [id, D, outro]);
