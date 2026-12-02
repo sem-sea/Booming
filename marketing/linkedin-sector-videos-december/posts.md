@@ -1,6 +1,6 @@
 # LinkedIn-posts B2B GEO Index, december 2026
 
-Versie 6 (2 december 2026). Posts en video's in simpele taal. Elke vergelijking gaat alleen over bedrijven van hetzelfde type: in de index krijgt elk bedrijf de vragen van zijn eigen categorie (veld "cat" in companies.json). De koplopers onderaan zijn van hetzelfde type als het verhaal, of staan expliciet als "hele sector" benoemd. Cijfers uit de meting van 1 december 2026.
+Versie 7 (2 december 2026). Posts en video's in simpele taal. Alle vergelijkingen zijn nagelopen met de categoriecheck (tools/geo-index/audit-2026-12.csv): elke vergelijking gaat over bedrijven die echt hetzelfde doen, en bedrijven die in de index onder een verkeerde categorie staan, gebruiken we niet als voorbeeld. De koplopers onderaan zijn van hetzelfde type als het verhaal, of staan expliciet als "hele sector" benoemd. Cijfers uit de meting van 1 december 2026.
 
 Planning: de uitslag op donderdag 3 december, daarna 3 posts per week (maandag, woensdag, vrijdag). Bovenaan staan de posts met de meeste kans op nieuwe klanten.
 
@@ -21,7 +21,7 @@ Van de bedrijven uit onze lijst die AI noemt, is in het Nederlands 74% Nederland
 Dat is de grootste uitkomst van onze eerste B2B GEO Index. We vroegen ChatGPT, Claude, Gemini en Perplexity welke bedrijven ze aanraden. Over 400 B2B-bedrijven. Dat leverde 1.727 antwoorden op.
 
 Nog drie dingen die opvallen:
-1. Een goede website is niet genoeg. Centric heeft een topwebsite en werd geen enkele keer genoemd. Zo zijn er 42 Nederlandse bedrijven: technisch goed, toch weinig genoemd.
+1. Een goede website is niet genoeg. Centric heeft een topwebsite en werd geen enkele keer aangeraden. Zo zijn er tientallen Nederlandse bedrijven: technisch goed, toch weinig genoemd.
 2. De AI's zijn het vaak oneens. Leg twee lijstjes naast elkaar en gemiddeld komt maar 58% overeen. Alleen ChatGPT checken is dus niet genoeg.
 3. AI leunt op andere sites. Bij advocaten is dat juristenblog.nl, bij adviesbureaus consultancy.nl.
 
@@ -42,7 +42,7 @@ Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-
 
 Vraag AI om een IT-bedrijf voor maatwerksoftware, en Centric komt niet voorbij. Terwijl Centric een van de beste websites heeft die we zagen.
 
-We vroegen het aan ChatGPT, Claude, Gemini en Perplexity. Twaalf keer. Centric werd geen enkele keer genoemd.
+We vroegen het aan ChatGPT, Claude, Gemini en Perplexity. Twaalf keer. Centric werd geen enkele keer aangeraden.
 
 Info Support, ook een bouwer van maatwerksoftware, kwam 11 keer voor. Met een minder goede website: 67 tegen 98.
 
@@ -67,11 +67,11 @@ Waarom nu: Slechtste sector van de index. En adviseurs zitten zelf veel op Linke
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-managementadvies-december-2026-nl.mp4
 
-Vraag AI om een Nederlands adviesbureau, en in 8 van de 10 gevallen hoor je dezelfde naam: Berenschot.
+Vraag AI om een adviesbureau voor organisatie en strategie, en Berenschot staat elke keer bovenaan. Twynstra Gudde bijna nooit.
 
-De andere negen bureaus uit onze lijst moeten het met de rest doen. Zeven worden nooit genoemd.
+Berenschot stond in alle 12 antwoorden, steeds als eerste. Twynstra Gudde, ook een breed adviesbureau, in 2.
 
-Twynstra Gudde heeft een goede website. Toch kwam het bureau maar in 2 van de 12 antwoorden voor.
+Terwijl Twynstra Gudde de betere website heeft: 78 tegen 63. En een Wikipedia-pagina.
 
 Het wordt nog gekker. Vraag je het in het Nederlands, dan raadt AI vooral buitenlandse bureaus aan. Maar 27% is Nederlands. Over alle sectoren is dat 74%.
 
@@ -98,7 +98,7 @@ In de helft van de antwoorden gebruikte AI die blog. Daarna legalrank.nl, e-lega
 
 De websites van de kantoren zelf staan niet eens in de top 10.
 
-Pels Rijcken heeft een goede website. AI noemde het kantoor geen enkele keer.
+Loyens & Loeff heeft een goede website en een Wikipedia-pagina. Toch noemde AI het kantoor maar 3 keer, in 12 antwoorden. De Brauw Blackstone Westbroek 10 keer.
 
 Wie in die blogs en ranglijsten staat, wordt genoemd.
 
@@ -196,7 +196,7 @@ Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-
 
 Vraag AI om een verzekeraar voor bedrijven, en Nh1816 komt niet voorbij. Terwijl Nh1816 de beste website van alle verzekeraars in onze lijst heeft.
 
-Geen enkele keer genoemd, in 12 antwoorden. Bovemij 1 keer. NN Group 9 keer. Alle drie verzekeraars voor bedrijven.
+Geen enkele keer genoemd, in 12 antwoorden. NN Group, ook een verzekeraar voor bedrijven, 9 keer.
 
 AI baseert zijn antwoord hier vooral op reviews en vergelijkingssites. Trustpilot staat bovenaan.
 
@@ -271,19 +271,21 @@ Waarom nu: Veel groothandels, en een tip die ze morgen kunnen doen.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-groothandel-december-2026-nl.mp4
 
-Vraag AI om een leverancier van industriële componenten, en Van Leeuwen Buizen komt niet voorbij. Terwijl ze een goede website en een Wikipedia-pagina hebben.
+Vraag AI om een groothandel voor horeca, en Hanos staat er bijna altijd in. Maar bovenaan staat Sligro.
 
-Geen enkele keer genoemd, in 12 antwoorden.
+Hanos stond in 11 van de 12 antwoorden. Eén keer als eerste.
 
-ERIKS, ook een leverancier van industriële componenten, kwam 11 keer voor. Steeds als eerste. Met een zwakkere website.
+Sligro stond in alle 12, en 11 keer als eerste. Met een minder goede website: 70 tegen 88.
 
-AI gebruikt hier het meest europages.nl, een bedrijvengids. Daarna tvh.com en revenuebase.ai.
+En de eerste naam is waar een inkoper begint.
+
+AI gebruikt in deze sector het meest europages.nl, een bedrijvengids. Daarna tvh.com en revenuebase.ai.
 
 Wie daar goed beschreven staat, heeft een streepje voor.
 
 Dit komt uit de B2B GEO Index van december. Elke maand meten we welke bedrijven AI aanraadt, en hoe goed AI hun website kan lezen.
 
-De sector Groothandel staat op plek 8 van de 20. Beste leveranciers van industriële componenten in de index: @ERIKS (62).
+De sector Groothandel staat op plek 8 van de 20. Beste horecagroothandels in de index: @Hanos (83) en @Sligro (79).
 
 Bekijk de hele lijst en check gratis je eigen website:
 https://boomingventure.com/nl/b2b-geo-index/groothandel/
@@ -373,7 +375,7 @@ Vraag AI om een vervoerder voor wegtransport, en Ewals Cargo Care komt bijna nie
 
 Ewals werd 3 keer genoemd, in 12 antwoorden. Met een website van 90 van de 100.
 
-Vos Logistics, ook een vervoerder, kwam 4 keer voor met een zwakkere website. Den Hartogh geen enkele keer.
+Vos Logistics, ook een vervoerder voor wegtransport, kwam 4 keer voor. Met een zwakkere website.
 
 AI baseert zijn antwoord hier vooral op Wikipedia, de site van de Rotterdamse haven en die van DHL.
 
@@ -394,17 +396,19 @@ Waarom nu: Kleinere groep. Vooral bereik.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-elektronica-en-elektrotechniek-december-2026-nl.mp4
 
-Vraag AI om een leverancier van laadpalen, en Heliox komt nooit voorbij. Alfen bijna altijd.
+Vraag AI om een chipfabrikant voor auto's en industrie, en NXP staat elke keer bovenaan. Nexperia nooit.
 
-Alfen stond in 13 van de 16 antwoorden, en dan steeds als eerste. Heliox in geen enkel.
+NXP stond in alle 16 antwoorden, steeds als eerste. Nexperia in 11, maar nooit als eerste.
 
-Heliox heeft een redelijke website, maar bleef helemaal buiten beeld.
+Hun websites scoren precies even goed: allebei 45 van de 100.
+
+Het verschil zit dus niet in de website.
 
 AI gebruikt in deze sector veel verschillende sites. Van europages.nl tot Tweakers en de NOS. Er is niet één site die alles bepaalt.
 
 Dit zagen we in de eerste B2B GEO Index. Elke maand vragen we ChatGPT, Claude, Gemini en Perplexity welke bedrijven ze aanraden.
 
-De sector Elektronica en elektrotechniek staat op plek 9 van de 20. Beste leveranciers van laadpalen in de index: @Alfen (74).
+De sector Elektronica en elektrotechniek staat op plek 9 van de 20. Beste chipfabrikanten voor auto's en industrie in de index: @NXP Semiconductors (64) en @Nexperia (52).
 
 Benieuwd hoe jouw bedrijf ervoor staat? Bekijk de lijst en check gratis je website:
 https://boomingventure.com/nl/b2b-geo-index/elektronica/
@@ -417,15 +421,13 @@ Waarom nu: Goede tip, maar weinig marketeers in deze groep.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-chemie-december-2026-nl.mp4
 
-Vraag AI om een chemiebedrijf, en 3 van de 10 bedrijven uit onze lijst hoor je nooit.
+Vraag AI om een chemiebedrijf, en het antwoord komt vaak uit een bedrijvengids. Europages zat in 38% van de antwoorden.
 
-Teijin Aramid, Holland Colours en Arlanxeo kwamen elk in hun eigen vakgebied in geen van de 16 antwoorden voor.
+Geen site gebruikt AI in de chemie vaker.
 
-Avebe heeft een sterke website en werd 2 keer genoemd.
+Een topwebsite helpt, maar is niet alles. dsm-firmenich heeft de beste website van alle chemiebedrijven in onze lijst: 94 van de 100. Toch stond het in maar 9 van de 16 antwoorden over ingrediënten.
 
-AI baseert zijn antwoord hier vooral op bedrijvengidsen. Europages zat in 38% van de antwoorden.
-
-Een goed profiel daar is in de chemie dus echt de moeite waard.
+Een goed profiel in die gids is in de chemie dus de moeite waard.
 
 Dit komt uit de B2B GEO Index van december. Elke maand meten we welke bedrijven AI aanraadt, en hoe goed AI hun website kan lezen.
 
@@ -573,7 +575,7 @@ Of the companies from our list that AI names, 74% are Dutch when you ask in Dutc
 That is the biggest finding in our first B2B GEO Index. We asked ChatGPT, Claude, Gemini and Perplexity which companies they recommend. 400 B2B companies, 1,727 answers.
 
 Three more things stand out:
-1. A good website is not enough. monday.com has a perfect website and was named in 5 of 12 answers. 50 international companies are like that: a strong site, rarely named.
+1. A good website is not enough. OVHcloud has a website that scores 94, and came up in just 2 of 12 answers. Dozens of international companies are like that: a strong site, rarely named.
 2. The AIs often disagree. Put two of their lists side by side and only 64% match. Checking ChatGPT alone is not enough.
 3. AI leans on other sites. For law firms that is chambers.com. For chemical companies, one business data site.
 
@@ -592,17 +594,21 @@ Why now: Software buyers often find vendors through AI (Bain, 2026).
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/en/geo-index-software-december-2026-en.mp4
 
-Ask AI for project management software, and monday.com shows up in fewer than half the answers. Atlassian is in all of them.
+Ask AI for CRM software, and Salesforce is always in the answer. But never first. HubSpot is.
 
-Both have a perfect website. monday.com came up in 5 of 12 answers. Atlassian in all 12, and first in 11.
+Salesforce showed up in all 12 answers. First in none.
 
-Same perfect website. Very different result.
+HubSpot was in all 12 too, and first every time. With a perfect website: 100 out of 100. Salesforce scores 84.
+
+Pipedrive: 11 of 12, never first.
+
+So all three get named. Only one gets read first.
 
 AI bases its answer here mostly on sites like ones.com, zendesk.com and gartner.com.
 
 We saw this in the first B2B GEO Index. Every month we ask ChatGPT, Claude, Gemini and Perplexity which companies they recommend.
 
-The Software sector is the top sector of the 20. Top project management tools in the index: @Atlassian (94).
+The Software sector is the top sector of the 20. Top CRM tools in the index: @HubSpot (91), @Pipedrive (85) and @Salesforce (85).
 
 Curious where your company stands? See the list and check your website for free:
 https://boomingventure.com/b2b-geo-index/software/
@@ -917,11 +923,11 @@ DHL's site showed up in 19% of the answers. Then a handful of specialist sites.
 
 So the answer AI gives is shaped by DHL and a few specialists.
 
-Flexport shows up in all 12 answers and comes first every time.
+Among freight forwarders, Kuehne+Nagel and DSV show up in all 12 answers. CEVA Logistics in just 2.
 
 This comes from the December B2B GEO Index. Every month we measure which companies AI recommends, and how well AI can read their websites.
 
-The Transport and logistics sector ranks 4 of 20. Leaders across the sector: @Kuehne+Nagel (88), @Flexport (87) and @Maersk (87).
+The Transport and logistics sector ranks 4 of 20. Top freight forwarders in the index: @Kuehne+Nagel (88) and @DSV (79).
 
 See the full list and check your own website for free:
 https://boomingventure.com/b2b-geo-index/transport-logistics/
@@ -982,13 +988,11 @@ Why now: Striking, but few companies that buy help with this.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/en/geo-index-energy-december-2026-en.mp4
 
-Ask AI for an energy supplier for businesses, and RWE, Vattenfall and Iberdrola never come up. Not once in 12 answers.
+Ask AI for an energy supplier for businesses, and Vattenfall, Iberdrola and Enel never come up. Not once in 12 answers.
 
-Statkraft and Enel: also 0. That is 5 of the 9 energy suppliers in our list.
+All three have a Wikipedia page. Vattenfall and Enel also have good websites.
 
-RWE even has a good website.
-
-EDF, in the same field, came up in 9 of 12 answers.
+EDF, in the same field, came up in 9 of 12 answers. Engie in 5, with the best website of the group.
 
 AI bases its answer here mostly on Wikipedia and comparison sites.
 
@@ -1051,9 +1055,11 @@ Why now: Weakest sector, but few firms that buy help.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/en/geo-index-civil-engineering-december-2026-en.mp4
 
-Ask AI for a construction firm, and Strabag, Ferrovial and ACS never come up. Not once in 12 answers.
+Ask AI for a construction firm, and Strabag and ACS never come up. Not once in 12 answers.
 
-Vinci has a good website and came up in 2 of 12 answers.
+Both have a decent website. Strabag scores 78.
+
+Vinci has a good website too and came up in 2 of 12 answers. Bechtel in 9.
 
 Civil engineering is the weakest sector in our index.
 

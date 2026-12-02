@@ -17,7 +17,7 @@
   },
   "s1": {
    "big": "0 keer",
-   "txt": "noemde AI Centric, in 12 antwoorden. Info Support, ook maatwerksoftware: 11 keer.",
+   "txt": "raadde AI Centric aan, in 12 antwoorden. Info Support, ook maatwerksoftware: 11 keer.",
    "src": "Bron: B2B GEO Index, december 2026",
    "q": "Een goede website is niet genoeg."
   },
@@ -109,10 +109,10 @@
    "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
-   "big": "80%",
-   "txt": "van de keren dat AI een Nederlands bureau uit onze lijst noemt, is het Berenschot.",
+   "big": "12 tegen 2",
+   "txt": "Zo vaak noemde AI Berenschot en Twynstra Gudde. Terwijl Twynstra Gudde de betere website heeft.",
    "src": "Bron: B2B GEO Index, december 2026",
-   "q": "Zeven van de tien bureaus hoor je nooit."
+   "q": "Maar 27% van de genoemde bureaus is Nederlands."
   },
   "s4": {
    "h": "Managementadvies",
@@ -842,7 +842,7 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Groothandel",
-   "big": "Vraag AI om een industriële groothandel.",
+   "big": "Vraag AI om een horecagroothandel.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -853,10 +853,10 @@
    "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
-   "big": "0 keer",
-   "txt": "noemde AI Van Leeuwen Buizen, in 12 antwoorden. ERIKS, zelfde vak: 11 keer.",
+   "big": "1 van 12",
+   "txt": "keer stond Hanos bovenaan. Sligro, ook horecagroothandel: 11 keer.",
    "src": "Bron: B2B GEO Index, december 2026",
-   "q": "AI leest hier vooral bedrijvengidsen."
+   "q": "Terwijl Hanos de betere website heeft."
   },
   "s4": {
    "h": "Groothandel",
@@ -1307,7 +1307,7 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Elektronica en elektrotechniek",
-   "big": "Vraag AI om een leverancier van laadpalen.",
+   "big": "Vraag AI om een chipfabrikant.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -1319,9 +1319,9 @@
   },
   "s1": {
    "big": "0 van 16",
-   "txt": "antwoorden noemde Heliox. Alfen, ook laadpalen: 13 keer.",
+   "txt": "keer stond Nexperia bovenaan. NXP, ook chipfabrikant: 16 keer.",
    "src": "Bron: B2B GEO Index, december 2026",
-   "q": "AI leest hier veel verschillende sites."
+   "q": "Allebei een website van 45."
   },
   "s4": {
    "h": "Elektronica en elektrotechniek",
@@ -1865,7 +1865,7 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Software",
-   "big": "Ask AI for project management software.",
+   "big": "Ask AI for CRM software.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -1876,10 +1876,10 @@
    "ask": "Does your company show up?"
   },
   "s1": {
-   "big": "5 of 12",
-   "txt": "AI answers named monday.com. Atlassian, same field: 12 of 12.",
+   "big": "0 of 12",
+   "txt": "times AI named Salesforce first. HubSpot, same field: 12 of 12.",
    "src": "Source: B2B GEO Index, December 2026",
-   "q": "Both have a perfect website."
+   "q": "Named is not the same as first."
   },
   "s4": {
    "h": "Software",
@@ -3088,7 +3088,7 @@
    "big": "19%",
    "txt": "of AI answers about logistics used dhl.com. More than any other site.",
    "src": "Source: B2B GEO Index, December 2026",
-   "q": "Flexport: first in all 12."
+   "q": "Kuehne+Nagel and DSV: in all 12."
   },
   "s4": {
    "h": "Transport and logistics",
@@ -3364,8 +3364,8 @@
    "ask": "Does your company show up?"
   },
   "s1": {
-   "big": "5 of 9",
-   "txt": "energy suppliers in our list were never named. RWE and Vattenfall among them.",
+   "big": "0 of 12",
+   "txt": "AI answers named Vattenfall. Enel and Iberdrola: also 0.",
    "src": "Source: B2B GEO Index, December 2026",
    "q": "EDF, same field: 9 of 12."
   },
@@ -3644,7 +3644,7 @@
   },
   "s1": {
    "big": "0 of 12",
-   "txt": "AI answers named Strabag, Ferrovial or ACS.",
+   "txt": "AI answers named Strabag or ACS.",
    "src": "Source: B2B GEO Index, December 2026",
    "q": "Almost half the answers use one data site."
   },

@@ -1,6 +1,6 @@
 # Postteksten december 2026
 
-Versie 5 (2 december 2026). Plaatsen op donderdag 3 december.
+Versie 7 (2 december 2026). Plaatsen op donderdag 3 december.
 
 ## NL
 
@@ -11,7 +11,7 @@ Van de bedrijven uit onze lijst die AI noemt, is in het Nederlands 74% Nederland
 Dat is de grootste uitkomst van onze eerste B2B GEO Index. We vroegen ChatGPT, Claude, Gemini en Perplexity welke bedrijven ze aanraden. Over 400 B2B-bedrijven. Dat leverde 1.727 antwoorden op.
 
 Nog drie dingen die opvallen:
-1. Een goede website is niet genoeg. Centric heeft een topwebsite en werd geen enkele keer genoemd. Zo zijn er 42 Nederlandse bedrijven: technisch goed, toch weinig genoemd.
+1. Een goede website is niet genoeg. Centric heeft een topwebsite en werd geen enkele keer aangeraden. Zo zijn er tientallen Nederlandse bedrijven: technisch goed, toch weinig genoemd.
 2. De AI's zijn het vaak oneens. Leg twee lijstjes naast elkaar en gemiddeld komt maar 58% overeen. Alleen ChatGPT checken is dus niet genoeg.
 3. AI leunt op andere sites. Bij advocaten is dat juristenblog.nl, bij adviesbureaus consultancy.nl.
 
@@ -31,7 +31,7 @@ Of the companies from our list that AI names, 74% are Dutch when you ask in Dutc
 That is the biggest finding in our first B2B GEO Index. We asked ChatGPT, Claude, Gemini and Perplexity which companies they recommend. 400 B2B companies, 1,727 answers.
 
 Three more things stand out:
-1. A good website is not enough. monday.com has a perfect website and was named in 5 of 12 answers. 50 international companies are like that: a strong site, rarely named.
+1. A good website is not enough. OVHcloud has a website that scores 94, and came up in just 2 of 12 answers. Dozens of international companies are like that: a strong site, rarely named.
 2. The AIs often disagree. Put two of their lists side by side and only 64% match. Checking ChatGPT alone is not enough.
 3. AI leans on other sites. For law firms that is chambers.com. For chemical companies, one business data site.
 

@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const jobs = require('./jobs_dec.json');
 const FPS = 30;
+const scenesOnly = process.env.SCENES ? process.env.SCENES.split(',') : null;
 const SC = [['s0', 2.5, true], ['s1', 5.0, true], ['sa', 5.5, true], ['s4', 5.5, true], ['s5', 6.0, true], ['s3', 6.0, true], ['s6', 6.0, false]];
 const TOT = SC.reduce((a, s) => a + s[1], 0);
 function enc(out, off) {
@@ -29,6 +30,7 @@ function write(p, buf) { return new Promise(r => p.stdin.write(buf) ? r() : p.st
     let off = 0, shots = 0; const files = [];
     for (const [id, D, outro] of SC) {
       const f = path.join('parts_dec', j.file, id + '.mp4');
+      if (scenesOnly && !scenesOnly.includes(id) && fs.existsSync(f)) { files.push(f); off += D; continue; }
       const e = enc(f, off.toFixed(4));
       const n = Math.round(D * FPS);
       const end = await page.evaluate(([id, D, o]) => draw(id, 0, D, o), [id, D, outro]);

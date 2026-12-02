@@ -44,7 +44,7 @@
   "s3": {
    "h": "Wat opvalt",
    "checks": [
-    "Een goede website is niet genoeg: 42 bedrijven worden toch weinig genoemd",
+    "Een goede website is niet genoeg: tientallen bedrijven worden toch weinig genoemd",
     "De AI-assistenten zijn het vaak oneens: maar 58% komt overeen",
     "Bij advocaten komt het antwoord vaak van juristenblog.nl",
     "Bij adviesbureaus komt het antwoord vaak van consultancy.nl"
@@ -151,7 +151,7 @@
   "s3": {
    "h": "What stands out",
    "checks": [
-    "A good website is not enough: 50 companies are still rarely named",
+    "A good website is not enough: dozens of companies are still rarely named",
     "The AI assistants often disagree: only 64% match",
     "For law firms, the answer often comes from chambers.com",
     "For chemical companies, over a third of answers use one data site"
