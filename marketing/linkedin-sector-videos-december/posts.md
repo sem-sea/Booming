@@ -1,6 +1,6 @@
 # LinkedIn-posts B2B GEO Index, december 2026
 
-Versie 5 (2 december 2026). Posts en video's in simpele taal: elke post en video opent met de situatie van een koper ("Vraag AI om een ..., en ... komt niet voorbij"). Cijfers uit de meting van 1 december 2026.
+Versie 6 (2 december 2026). Posts en video's in simpele taal. Elke vergelijking gaat alleen over bedrijven van hetzelfde type: in de index krijgt elk bedrijf de vragen van zijn eigen categorie (veld "cat" in companies.json). De koplopers onderaan zijn van hetzelfde type als het verhaal, of staan expliciet als "hele sector" benoemd. Cijfers uit de meting van 1 december 2026.
 
 Planning: de uitslag op donderdag 3 december, daarna 3 posts per week (maandag, woensdag, vrijdag). Bovenaan staan de posts met de meeste kans op nieuwe klanten.
 
@@ -40,21 +40,21 @@ Waarom nu: Veel IT-bedrijven in Nederland, en het sterkste verhaal van de hele i
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-it-diensten-december-2026-nl.mp4
 
-Vraag AI welk IT-bedrijf je moet kiezen, en Centric komt niet voorbij. Terwijl Centric een van de beste websites heeft die we zagen.
+Vraag AI om een IT-bedrijf voor maatwerksoftware, en Centric komt niet voorbij. Terwijl Centric een van de beste websites heeft die we zagen.
 
 We vroegen het aan ChatGPT, Claude, Gemini en Perplexity. Twaalf keer. Centric werd geen enkele keer genoemd.
 
-Aan de website ligt het niet. Technisch is die bijna perfect: 98 van de 100.
+Info Support, ook een bouwer van maatwerksoftware, kwam 11 keer voor. Met een minder goede website: 67 tegen 98.
 
-Sue en Wortell hebben ook een goede website. Ook zij werden niet genoemd.
+Aan de website van Centric ligt het dus niet.
 
 AI baseert zijn antwoord hier vooral op andere sites, zoals appfront.nl, consultancy.nl en Clutch.
 
-Een goede website is dus het begin. Niet het eind.
+Een goede website is het begin. Niet het eind.
 
 Dit komt uit de B2B GEO Index van december. Elke maand meten we welke bedrijven AI aanraadt, en hoe goed AI hun website kan lezen.
 
-IT-diensten staat op plek 18 van de 20 sectoren. Koplopers: @Xebia (81), @Info Support (71) en @Northwave (65).
+De sector IT-diensten staat op plek 18 van de 20. Beste IT-bedrijven voor maatwerksoftware in de index: @Info Support (71).
 
 Benieuwd hoe jouw bedrijf ervoor staat? Bekijk de lijst en check gratis je website:
 https://boomingventure.com/nl/b2b-geo-index/it-diensten/
@@ -79,7 +79,7 @@ AI baseert zijn antwoord hier vooral op consultancy.nl.
 
 Dit komt uit de B2B GEO Index van december. Elke maand meten we welke bedrijven AI aanraadt, en hoe goed AI hun website kan lezen.
 
-Managementadvies staat op de laatste plek van de 20 sectoren. Koploper: @Berenschot (74).
+De sector Managementadvies staat op de laatste plek van de 20. Beste adviesbureaus voor organisatie en strategie in de index: @Berenschot (74).
 
 Bekijk de hele lijst en check gratis je eigen website:
 https://boomingventure.com/nl/b2b-geo-index/managementadvies/
@@ -106,7 +106,7 @@ Het gaat om 12 antwoorden. Kijk dus vooral naar het patroon.
 
 Dit zagen we in de eerste B2B GEO Index. Elke maand vragen we ChatGPT, Claude, Gemini en Perplexity welke bedrijven ze aanraden.
 
-De juridische sector staat op plek 19 van de 20 sectoren. Koplopers: @De Brauw Blackstone Westbroek (77), @Houthoff (62) en @NautaDutilh (61).
+De sector Juridische dienstverlening staat op plek 19 van de 20. Beste advocatenkantoren voor ondernemingsrecht in de index: @De Brauw Blackstone Westbroek (77), @Houthoff (62) en @NautaDutilh (61).
 
 Benieuwd hoe jouw bedrijf ervoor staat? Bekijk de lijst en check gratis je website:
 https://boomingventure.com/nl/b2b-geo-index/juridische-dienstverlening/
@@ -127,13 +127,11 @@ Het gaat om driessen.nl. AI gebruikte die site in 38% van de antwoorden.
 
 Daarna volgen nieuws.nl, mtsprout.nl en recruitmenttraining.pro.
 
-Randstad krijgt bijna een derde van alle keren dat AI een bureau uit onze lijst noemt.
-
-Start People en Unique hebben allebei een goede website. AI noemde ze 2 en 3 keer, in 12 antwoorden.
+Randstad stond in alle 12 antwoorden. Start People en Unique, ook uitzendbureaus met een goede website, kwamen 2 en 3 keer voor.
 
 Dit komt uit de B2B GEO Index van december. Elke maand meten we welke bedrijven AI aanraadt, en hoe goed AI hun website kan lezen.
 
-Uitzenden en werving staat op plek 16 van de 20 sectoren. Koplopers: @Randstad (81), @Brunel (80) en @YoungCapital (68).
+De sector Uitzenden en werving staat op plek 16 van de 20. Beste uitzendbureaus in de index: @Randstad (81) en @YoungCapital (68).
 
 Bekijk de hele lijst en check gratis je eigen website:
 https://boomingventure.com/nl/b2b-geo-index/uitzenden-werving/
@@ -146,19 +144,19 @@ Waarom nu: Kopers van software zoeken hun leverancier vaak via AI (Bain, 2026).
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-software-december-2026-nl.mp4
 
-Vraag AI om goede Nederlandse software, en Unit4 komt bijna nooit voorbij. Bynder, TOPdesk en Mendix wel. Steeds bovenaan.
+Vraag AI om ERP- en HR-software, en Unit4 komt bijna nooit voorbij. AFAS staat er elke keer in.
 
-We vroegen het per vakgebied. Unit4 stond in 1 van de 12 antwoorden. Bynder, TOPdesk en Mendix stonden in alle 12 antwoorden over hun eigen vakgebied.
+Unit4 stond in 1 van de 12 antwoorden. AFAS in alle 12, en 9 keer als eerste.
 
-AI baseert zijn antwoord hier vooral op een gids: bedrijfssoftwaregids.nl. Die zat in bijna een kwart van de antwoorden.
+AI baseert zijn antwoord hier vooral op een gids: bedrijfssoftwaregids.nl. Die zat in bijna een kwart van de antwoorden over software.
 
 Ook getapp.nl en capterra.nl gebruikt AI veel.
 
 Sta je goed in die gidsen, dan help je jezelf.
 
-Dit komt uit de B2B GEO Index van december. Elke maand meten we welke bedrijven AI aanraadt, en hoe goed AI hun website kan lezen.
+Dit zagen we in de eerste B2B GEO Index. Elke maand vragen we ChatGPT, Claude, Gemini en Perplexity welke bedrijven ze aanraden.
 
-Software staat op de eerste plek van de 20 sectoren. Koplopers: @Bynder (90), @TOPdesk (90) en @Mendix (85).
+De sector Software staat op de eerste plek van de 20. Beste leveranciers van ERP- en HR-software in de index: @AFAS Software (79).
 
 Benieuwd hoe jouw bedrijf ervoor staat? Bekijk de lijst en check gratis je website:
 https://boomingventure.com/nl/b2b-geo-index/software/
@@ -171,17 +169,17 @@ Waarom nu: Bureaus kunnen klant worden, en misschien ook partner.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-reclame-en-marktonderzoek-december-2026-nl.mp4
 
-Vraag AI om een reclame- of onderzoeksbureau, en Integron komt bijna niet voorbij. Terwijl de website sterk is.
+Vraag AI om een marktonderzoeksbureau, en Integron komt bijna niet voorbij. Terwijl de website sterk is.
 
-Integron werd 1 keer genoemd, in 12 antwoorden. DEPT 7 keer.
+Integron werd 1 keer genoemd, in 12 antwoorden. Markteffect 11 keer, met een minder goede website: 63 tegen 85.
 
 AI baseert zijn antwoord hier vooral op lijstjes en vakmedia, zoals Sortlist, Emerce en consultancy.nl. De sites van de bureaus zelf gebruikt AI veel minder.
 
-Grappig eigenlijk. Bureaus maken andere merken zichtbaar. Voor hun eigen naam helpt het om in die lijstjes te staan.
+Voor je eigen naam helpt het dus om in die lijstjes te staan.
 
 Dit komt uit de B2B GEO Index van december. Elke maand meten we welke bedrijven AI aanraadt, en hoe goed AI hun website kan lezen.
 
-Reclame en marktonderzoek staat op plek 15 van de 20 sectoren. Koplopers: @Ster (79), @Blauw Research (73) en @Markteffect (73).
+De sector Reclame en marktonderzoek staat op plek 15 van de 20. Beste marktonderzoeksbureaus in de index: @Blauw Research (73), @Markteffect (73) en @Motivaction (63).
 
 Bekijk de hele lijst en check gratis je eigen website:
 https://boomingventure.com/nl/b2b-geo-index/reclame-marktonderzoek/
@@ -196,17 +194,15 @@ Waarom nu: Beste website van de sector en nul keer genoemd. Dat wil elke verzeke
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-verzekeringen-december-2026-nl.mp4
 
-Vraag AI om een verzekeraar, en Nh1816 komt niet voorbij. Terwijl Nh1816 de beste website van de sector heeft.
+Vraag AI om een verzekeraar voor bedrijven, en Nh1816 komt niet voorbij. Terwijl Nh1816 de beste website van alle verzekeraars in onze lijst heeft.
 
-Geen enkele keer genoemd, in 12 antwoorden. Bovemij 1 keer. NN Group 9 keer.
+Geen enkele keer genoemd, in 12 antwoorden. Bovemij 1 keer. NN Group 9 keer. Alle drie verzekeraars voor bedrijven.
 
 AI baseert zijn antwoord hier vooral op reviews en vergelijkingssites. Trustpilot staat bovenaan.
 
-Van alle verzekeraars staat alleen Allianz Trade in de top 10 van sites die AI gebruikt.
-
 Dit zagen we in de eerste B2B GEO Index. Elke maand vragen we ChatGPT, Claude, Gemini en Perplexity welke bedrijven ze aanraden.
 
-Verzekeringen staat op plek 17 van de 20 sectoren. Koplopers: @NN Group (73), @a.s.r. (59) en @DAS (57).
+De sector Verzekeringen staat op plek 17 van de 20. Beste verzekeraars voor bedrijven in de index: @NN Group (73) en @a.s.r. (59).
 
 Benieuwd hoe jouw bedrijf ervoor staat? Bekijk de lijst en check gratis je website:
 https://boomingventure.com/nl/b2b-geo-index/verzekeringen/
@@ -215,25 +211,25 @@ https://boomingventure.com/nl/b2b-geo-index/verzekeringen/
 
 #### wo 23 dec: Machinebouw
 
-Waarom nu: Veel Nederlandse maakbedrijven, en ASML maakt het herkenbaar.
+Waarom nu: Veel Nederlandse maakbedrijven, en een helder contrast.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-machinebouw-december-2026-nl.mp4
 
-Vraag AI om een machinebouwer, en Moba komt niet voorbij. Terwijl Moba een sterke website heeft.
+Vraag AI om een machinebouwer voor de voedselindustrie, en Moba komt niet voorbij. Terwijl Moba een sterke website heeft.
 
-Moba werd geen enkele keer genoemd, in 16 antwoorden. Aalberts heeft een nog betere website en werd 2 keer genoemd.
+Moba werd geen enkele keer genoemd, in 16 antwoorden.
 
-ASML heeft een minder goede website. En staat in alle 16 antwoorden over zijn vakgebied, elke keer als eerste.
+Meyn en Rademaker bouwen ook machines voor de voedselindustrie. Zij kwamen 7 en 6 keer voor. Terwijl hun websites in onze check veel zwakker scoren.
 
 Een betere website betekent dus niet dat AI je vaker noemt.
 
 De site die AI hier het meest gebruikt, is Wikipedia.
 
-Wel goed nieuws: vraag je het in het Nederlands, dan is 88% van de genoemde bedrijven Nederlands.
+Wel goed nieuws: vraag je het in het Nederlands, dan is 88% van de genoemde machinebouwers Nederlands.
 
 Dit komt uit de B2B GEO Index van december. Elke maand meten we welke bedrijven AI aanraadt, en hoe goed AI hun website kan lezen.
 
-Machinebouw staat op plek 13 van de 20 sectoren. Koplopers: @Vanderlande (85), @Lely (81) en @ASML (80).
+De sector Machinebouw staat op plek 13 van de 20.
 
 Bekijk de hele lijst en check gratis je eigen website:
 https://boomingventure.com/nl/b2b-geo-index/machinebouw/
@@ -262,7 +258,7 @@ Check maar eens of jouw website dit ook op orde heeft.
 
 Dit zagen we in de eerste B2B GEO Index. Elke maand vragen we ChatGPT, Claude, Gemini en Perplexity welke bedrijven ze aanraden.
 
-Telecom staat op plek 6 van de 20 sectoren. Koplopers: @CM.com (96), @KPN (84) en @Voys (83).
+De sector Telecom staat op plek 6 van de 20. Beste platforms voor zakelijke berichten in de index: @CM.com (96) en @Bird (74).
 
 Benieuwd hoe jouw bedrijf ervoor staat? Bekijk de lijst en check gratis je website:
 https://boomingventure.com/nl/b2b-geo-index/telecom/
@@ -275,11 +271,11 @@ Waarom nu: Veel groothandels, en een tip die ze morgen kunnen doen.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-groothandel-december-2026-nl.mp4
 
-Vraag AI om een groothandel, en Van Leeuwen Buizen komt niet voorbij. Terwijl ze een goede website en een Wikipedia-pagina hebben.
+Vraag AI om een leverancier van industriële componenten, en Van Leeuwen Buizen komt niet voorbij. Terwijl ze een goede website en een Wikipedia-pagina hebben.
 
 Geen enkele keer genoemd, in 12 antwoorden.
 
-IMCD heeft een zwakkere website. Maar staat in alle 12 antwoorden, steeds als eerste.
+ERIKS, ook een leverancier van industriële componenten, kwam 11 keer voor. Steeds als eerste. Met een zwakkere website.
 
 AI gebruikt hier het meest europages.nl, een bedrijvengids. Daarna tvh.com en revenuebase.ai.
 
@@ -287,7 +283,7 @@ Wie daar goed beschreven staat, heeft een streepje voor.
 
 Dit komt uit de B2B GEO Index van december. Elke maand meten we welke bedrijven AI aanraadt, en hoe goed AI hun website kan lezen.
 
-Groothandel staat op plek 8 van de 20 sectoren. Koplopers: @Hanos (83), @Sligro (79) en @IMCD (68).
+De sector Groothandel staat op plek 8 van de 20. Beste leveranciers van industriële componenten in de index: @ERIKS (62).
 
 Bekijk de hele lijst en check gratis je eigen website:
 https://boomingventure.com/nl/b2b-geo-index/groothandel/
@@ -300,17 +296,17 @@ Waarom nu: Technische marketeers die snel zien wat dit oplevert.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-hosting-en-datacenters-december-2026-nl.mp4
 
-Vraag AI om een hostingbedrijf, en het antwoord komt vaak van de site van TransIP zelf. Geen site gebruikt AI vaker.
+Vraag AI om een webhoster, en het antwoord komt vaak van de site van TransIP zelf. Geen site gebruikt AI vaker.
 
-En TransIP staat ook in alle 12 antwoorden. De eigen website is dus bron én reclame tegelijk.
+En TransIP staat zelf ook in alle 12 antwoorden. De eigen website is dus bron én reclame tegelijk.
 
-Previder heeft een goede website. AI noemde het bedrijf 1 keer.
+Hostnet, ook een webhoster, werd 6 keer genoemd. Nooit als eerste.
 
-Hostnet werd 6 keer genoemd. Maar nooit als eerste.
+Bij dedicated servers zie je hetzelfde verschil. Previder heeft een goede website en werd 1 keer genoemd. Leaseweb 12 keer.
 
 Dit zagen we in de eerste B2B GEO Index. Elke maand vragen we ChatGPT, Claude, Gemini en Perplexity welke bedrijven ze aanraden.
 
-Hosting staat op plek 5 van de 20 sectoren. Koplopers: @TransIP (86), @NorthC (77) en @Nebius (73).
+De sector Hosting en datacenters staat op plek 5 van de 20. Beste webhosters in de index: @TransIP (86), @Vimexx (71) en @Hostnet (65).
 
 Benieuwd hoe jouw bedrijf ervoor staat? Bekijk de lijst en check gratis je website:
 https://boomingventure.com/nl/b2b-geo-index/hosting-datacenters/
@@ -329,13 +325,13 @@ Adyen stond in alle 12 antwoorden. Mollie ook, en elke keer als eerste.
 
 Dat verschil is groot. De eerste naam is de naam die een inkoper het eerst leest.
 
-Buckaroo heeft de beste website van de sector. 9 keer genoemd. Ook nooit als eerste.
+Buckaroo heeft de beste website van alle betaalproviders in onze lijst. 9 keer genoemd. Ook nooit als eerste.
 
 AI baseert zijn antwoord hier vooral op zakelijkbankieren.nl, onderneming.nl en financer.nl.
 
 Dit komt uit de B2B GEO Index van december. Elke maand meten we welke bedrijven AI aanraadt, en hoe goed AI hun website kan lezen.
 
-Banken en betalingen staat op plek 4 van de 20 sectoren. Koplopers: @Adyen (88), @Buckaroo (79) en @Mollie (75).
+De sector Banken en betalingen staat op plek 4 van de 20. Beste betaalproviders in de index: @Adyen (88), @Buckaroo (79) en @Mollie (75).
 
 Bekijk de hele lijst en check gratis je eigen website:
 https://boomingventure.com/nl/b2b-geo-index/banken-betalingen/
@@ -348,19 +344,19 @@ Waarom nu: Veel ingenieurs- en keuringsbureaus. Duidelijk contrast.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-ingenieurs-testen-en-keuren-december-2026-nl.mp4
 
-Vraag AI om een ingenieurs- of keuringsbureau, en Normec komt bijna niet voorbij. Arcadis elke keer.
+Vraag AI om een keuringsinstelling, en Normec komt bijna niet voorbij. Kiwa elke keer.
 
-Arcadis stond in alle 12 antwoorden. Normec in 1.
+Kiwa stond in alle 12 antwoorden, steeds als eerste. Normec in 1.
 
-Terwijl Normec de betere website heeft: 79 tegen 51.
+Terwijl Normec de betere website heeft: 79 tegen 63.
 
 Een goede website alleen is dus niet genoeg.
 
-Opvallend: AI haalt hier veel bij de overheid. Bijvoorbeeld bij pdok.nl en rijksoverheid.nl.
+Opvallend: in deze sector haalt AI veel bij de overheid. Bijvoorbeeld bij pdok.nl en rijksoverheid.nl.
 
 Dit zagen we in de eerste B2B GEO Index. Elke maand vragen we ChatGPT, Claude, Gemini en Perplexity welke bedrijven ze aanraden.
 
-Ingenieurs, testen en keuren staat op plek 11 van de 20 sectoren. Koplopers: @Fugro (79), @Witteveen+Bos (79) en @Kiwa (72).
+De sector Ingenieurs, testen en keuren staat op plek 11 van de 20. Beste keuringsinstellingen in de index: @Kiwa (72).
 
 Benieuwd hoe jouw bedrijf ervoor staat? Bekijk de lijst en check gratis je website:
 https://boomingventure.com/nl/b2b-geo-index/ingenieurs-testen-keuren/
@@ -373,11 +369,11 @@ Waarom nu: Bekende namen en een les die voor iedereen geldt.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-transport-en-logistiek-december-2026-nl.mp4
 
-Vraag AI om een logistiek bedrijf, en Portbase staat elke keer bovenaan. Ewals Cargo Care bijna nooit. Terwijl hun websites even goed zijn.
+Vraag AI om een vervoerder voor wegtransport, en Ewals Cargo Care komt bijna niet voorbij. Terwijl Ewals de beste website van alle vervoerders in onze lijst heeft.
 
-Allebei een sterke website: 90 van de 100. Portbase werd 12 keer genoemd, Ewals 3 keer.
+Ewals werd 3 keer genoemd, in 12 antwoorden. Met een website van 90 van de 100.
 
-Den Hartogh heeft ook een goede website en werd helemaal niet genoemd.
+Vos Logistics, ook een vervoerder, kwam 4 keer voor met een zwakkere website. Den Hartogh geen enkele keer.
 
 AI baseert zijn antwoord hier vooral op Wikipedia, de site van de Rotterdamse haven en die van DHL.
 
@@ -385,7 +381,7 @@ Een goede website is de basis. Genoemd worden komt door wat anderen over je schr
 
 Dit komt uit de B2B GEO Index van december. Elke maand meten we welke bedrijven AI aanraadt, en hoe goed AI hun website kan lezen.
 
-Transport en logistiek staat op plek 10 van de 20 sectoren. Koplopers: @Portbase (93), @PostNL (88) en @Mammoet (81).
+De sector Transport en logistiek staat op plek 10 van de 20.
 
 Bekijk de hele lijst en check gratis je eigen website:
 https://boomingventure.com/nl/b2b-geo-index/transport-logistiek/
@@ -398,17 +394,17 @@ Waarom nu: Kleinere groep. Vooral bereik.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-elektronica-en-elektrotechniek-december-2026-nl.mp4
 
-Vraag AI om een bedrijf in elektrotechniek, en NXP staat elke keer bovenaan. Heliox komt nooit voorbij.
+Vraag AI om een leverancier van laadpalen, en Heliox komt nooit voorbij. Alfen bijna altijd.
 
-NXP stond in alle 16 antwoorden, steeds als eerste. Nedap 14 keer, Philips 11 keer.
+Alfen stond in 13 van de 16 antwoorden, en dan steeds als eerste. Heliox in geen enkel.
 
-Heliox heeft een redelijke website, maar werd geen enkele keer genoemd.
+Heliox heeft een redelijke website, maar bleef helemaal buiten beeld.
 
-AI gebruikt hier veel verschillende sites. Van europages.nl tot Tweakers en de NOS. Er is niet één site die alles bepaalt.
+AI gebruikt in deze sector veel verschillende sites. Van europages.nl tot Tweakers en de NOS. Er is niet één site die alles bepaalt.
 
 Dit zagen we in de eerste B2B GEO Index. Elke maand vragen we ChatGPT, Claude, Gemini en Perplexity welke bedrijven ze aanraden.
 
-Elektrotechniek staat op plek 9 van de 20 sectoren. Koplopers: @Nedap (82), @Signify (75) en @Alfen (74).
+De sector Elektronica en elektrotechniek staat op plek 9 van de 20. Beste leveranciers van laadpalen in de index: @Alfen (74).
 
 Benieuwd hoe jouw bedrijf ervoor staat? Bekijk de lijst en check gratis je website:
 https://boomingventure.com/nl/b2b-geo-index/elektronica/
@@ -423,7 +419,7 @@ Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-
 
 Vraag AI om een chemiebedrijf, en 3 van de 10 bedrijven uit onze lijst hoor je nooit.
 
-Teijin Aramid, Holland Colours en Arlanxeo kwamen in geen van de 16 antwoorden voor.
+Teijin Aramid, Holland Colours en Arlanxeo kwamen elk in hun eigen vakgebied in geen van de 16 antwoorden voor.
 
 Avebe heeft een sterke website en werd 2 keer genoemd.
 
@@ -433,7 +429,7 @@ Een goed profiel daar is in de chemie dus echt de moeite waard.
 
 Dit komt uit de B2B GEO Index van december. Elke maand meten we welke bedrijven AI aanraadt, en hoe goed AI hun website kan lezen.
 
-Chemie staat op plek 14 van de 20 sectoren. Koplopers: @Avantium (81), @AkzoNobel (74) en @dsm-firmenich (70).
+De sector Chemie staat op plek 14 van de 20. Koplopers in de hele sector: @Avantium (81), @AkzoNobel (74) en @dsm-firmenich (70).
 
 Bekijk de hele lijst en check gratis je eigen website:
 https://boomingventure.com/nl/b2b-geo-index/chemie/
@@ -448,15 +444,15 @@ Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-
 
 Vraag AI om een vakuitgever, en Sdu staat er altijd in. Maar nooit bovenaan. Die plek is voor Wolters Kluwer.
 
-Sdu stond in alle 12 antwoorden en heeft de beste website van de sector. Toch kwam Wolters Kluwer elke keer als eerste.
+Sdu stond in alle 12 antwoorden en heeft de beste website van alle vakuitgevers. Toch kwam Wolters Kluwer elke keer als eerste.
 
 AI gebruikt de site van Wolters Kluwer ook nog eens als bron. In 1 op de 5 antwoorden.
 
-Sdu is samen met Gasunie de nummer 2 van Nederland in onze lijst. Een topscore. Maar niet de eerste naam.
+Sdu is samen met Gasunie de nummer 2 van alle 200 Nederlandse bedrijven in onze lijst. Een topscore. Maar niet de eerste naam.
 
 Dit zagen we in de eerste B2B GEO Index. Elke maand vragen we ChatGPT, Claude, Gemini en Perplexity welke bedrijven ze aanraden.
 
-Vakinformatie staat op plek 12 van de 20 sectoren. Koplopers: @Sdu (95), @Malmberg (72) en @Elsevier (70).
+De sector Vakinformatie en uitgeverijen staat op plek 12 van de 20. Beste aanbieders van juridische en fiscale vakinformatie in de index: @Sdu (95) en @Wolters Kluwer (69).
 
 Benieuwd hoe jouw bedrijf ervoor staat? Bekijk de lijst en check gratis je website:
 https://boomingventure.com/nl/b2b-geo-index/vakinformatie-uitgeverijen/
@@ -479,7 +475,7 @@ AI baseert zijn antwoord hier vooral op revenuebase.ai, Wikipedia en Cobouw.
 
 Dit komt uit de B2B GEO Index van december. Elke maand meten we welke bedrijven AI aanraadt, en hoe goed AI hun website kan lezen.
 
-Infra en waterbouw staat op plek 3 van de 20 sectoren. Koplopers: @Allseas (80), @Heerema Marine Contractors (79) en @Heijmans (79).
+De sector Infrastructuur en waterbouw staat op plek 3 van de 20. Koplopers in de hele sector: @Allseas (80), @Heerema Marine Contractors (79) en @Heijmans (79).
 
 Bekijk de hele lijst en check gratis je eigen website:
 https://boomingventure.com/nl/b2b-geo-index/infrastructuur-waterbouw/
@@ -502,7 +498,7 @@ De site van Gasunie zelf zat in 19% van de antwoorden.
 
 Dit zagen we in de eerste B2B GEO Index. Elke maand vragen we ChatGPT, Claude, Gemini en Perplexity welke bedrijven ze aanraden.
 
-Energie staat op plek 2 van de 20 sectoren. Koplopers: @Gasunie (95), @Enexis (90) en @Alliander (79).
+De sector Energie staat op plek 2 van de 20. Koplopers in de hele sector: @Gasunie (95), @Enexis (90) en @Alliander (79).
 
 Benieuwd hoe jouw bedrijf ervoor staat? Bekijk de lijst en check gratis je website:
 https://boomingventure.com/nl/b2b-geo-index/energie/
@@ -515,19 +511,17 @@ Waarom nu: Succesverhaal van grote namen. Mooi voor bereik.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-voertuigen-schepen-en-vliegtuigen-december-2026-nl.mp4
 
-Vraag AI om een scheepsbouwer, en Damen Shipyards staat elke keer bovenaan. VDL Groep doet hetzelfde in zijn vakgebied.
+Vraag AI om een scheepswerf voor werkschepen, en Damen Shipyards staat elke keer bovenaan.
 
-Allebei in alle 16 antwoorden als eerste genoemd.
+In alle 16 antwoorden, steeds als eerste.
 
-Wat ze gemeen hebben? Een sterke website en een Wikipedia-pagina.
+Damen heeft een sterke website en een Wikipedia-pagina.
 
-Die Wikipedia-pagina telt hier zwaar. Geen site gebruikt AI in deze sector vaker.
-
-Royal IHC heeft ook een Wikipedia-pagina en staat in alle 12 antwoorden.
+Die Wikipedia-pagina telt hier zwaar. Geen site gebruikt AI in deze sector vaker dan Wikipedia.
 
 Dit komt uit de B2B GEO Index van december. Elke maand meten we welke bedrijven AI aanraadt, en hoe goed AI hun website kan lezen.
 
-Scheeps- en voertuigbouw staat op plek 7 van de 20 sectoren. Koplopers: @Damen Shipyards (88), @VDL Groep (88) en @Royal IHC (81).
+De sector Voertuigen, schepen en vliegtuigen staat op plek 7 van de 20.
 
 Bekijk de hele lijst en check gratis je eigen website:
 https://boomingventure.com/nl/b2b-geo-index/voertuigen-schepen-vliegtuigen/
@@ -598,19 +592,17 @@ Why now: Software buyers often find vendors through AI (Bain, 2026).
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/en/geo-index-software-december-2026-en.mp4
 
-Ask AI to recommend software, and monday.com shows up in fewer than half the answers. Even with a perfect website.
+Ask AI for project management software, and monday.com shows up in fewer than half the answers. Atlassian is in all of them.
 
-We asked ChatGPT, Claude, Gemini and Perplexity. monday.com came up in 5 of 12 answers. Workday too.
-
-Atlassian and HubSpot also have perfect websites. They show up in all 12 answers about their field. HubSpot comes first every time.
+Both have a perfect website. monday.com came up in 5 of 12 answers. Atlassian in all 12, and first in 11.
 
 Same perfect website. Very different result.
 
 AI bases its answer here mostly on sites like ones.com, zendesk.com and gartner.com.
 
-This comes from the December B2B GEO Index. Every month we measure which companies AI recommends, and how well AI can read their websites.
+We saw this in the first B2B GEO Index. Every month we ask ChatGPT, Claude, Gemini and Perplexity which companies they recommend.
 
-Software is the top sector of the 20 we measured. Leaders: @Atlassian (94), @HubSpot (91) and @Pipedrive (85).
+The Software sector is the top sector of the 20. Top project management tools in the index: @Atlassian (94).
 
 Curious where your company stands? See the list and check your website for free:
 https://boomingventure.com/b2b-geo-index/software/
@@ -639,7 +631,7 @@ It is 12 answers, so look at the pattern.
 
 This comes from the December B2B GEO Index. Every month we measure which companies AI recommends, and how well AI can read their websites.
 
-IT services ranks 19 of the 20 sectors we measured. Leaders: @Accenture (78), @Capgemini (74) and @IBM (60).
+The IT services sector ranks 19 of 20. Top IT services firms in the index: @Accenture (78), @Capgemini (74) and @IBM (60).
 
 See the full list and check your own website for free:
 https://boomingventure.com/b2b-geo-index/it-services/
@@ -652,11 +644,11 @@ Why now: Consultants sell on reputation and post a lot on LinkedIn.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/en/geo-index-management-consulting-december-2026-en.mp4
 
-Ask AI for a consultancy, and Roland Berger rarely comes up. Deloitte almost always does.
+Ask AI for a strategy consultancy, and Roland Berger rarely comes up. McKinsey does, with a much weaker website.
 
-Roland Berger came up in 3 of 12 answers. Its website is good.
+Roland Berger came up in 3 of 12 answers. Its website scores 81 out of 100.
 
-Deloitte shows up in all 12, and comes first in 11.
+McKinsey came up in 10 of 12, with a website that scores 15. Bain & Company in 11.
 
 In the Netherlands there is a twist. Ask a consulting question in Dutch and AI mostly names international firms. Only 27% of the firms it names are Dutch.
 
@@ -664,7 +656,7 @@ AI bases its answer here mostly on worldmetrics.org, roadtooffer.com and Wikiped
 
 We saw this in the first B2B GEO Index. Every month we ask ChatGPT, Claude, Gemini and Perplexity which companies they recommend.
 
-Management consulting ranks 8 of the 20 sectors we measured. Leaders: @Bain & Company (83), @KPMG (79) and @Deloitte (75).
+The Management consulting sector ranks 8 of 20. Top strategy consultancies in the index: @Bain & Company (83) and @Boston Consulting Group (59).
 
 Curious where your company stands? See the list and check your website for free:
 https://boomingventure.com/b2b-geo-index/management-consulting/
@@ -691,7 +683,7 @@ It is a small sample. Look at the pattern, not the exact numbers.
 
 This comes from the December B2B GEO Index. Every month we measure which companies AI recommends, and how well AI can read their websites.
 
-Legal services ranks 11 of the 20 sectors we measured. Leaders: @Latham & Watkins (69), @Freshfields (66) and @Baker McKenzie (63).
+The Legal services sector ranks 11 of 20. Top corporate law firms in the index: @Latham & Watkins (69), @Freshfields (66) and @Baker McKenzie (63).
 
 See the full list and check your own website for free:
 https://boomingventure.com/b2b-geo-index/legal-services/
@@ -704,17 +696,17 @@ Why now: Recruiters live on LinkedIn. Lots of reach and comments.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/en/geo-index-staffing-and-recruitment-december-2026-en.mp4
 
-Ask AI for a recruitment firm, and PageGroup never comes up. Not once in 12 answers.
+Ask AI for a recruitment agency, and PageGroup never comes up. Not once in 12 answers.
 
 Its website is decent. Hays has a website just as good and was named once.
 
-Korn Ferry was named in 11 of 12 answers.
+Robert Half, also a recruitment agency, was named in 9 of 12 answers.
 
 AI bases its answer here mostly on recruiting blogs and tools, like pin.com and noon.ai.
 
 We saw this in the first B2B GEO Index. Every month we ask ChatGPT, Claude, Gemini and Perplexity which companies they recommend.
 
-Recruitment ranks 12 of the 20 sectors we measured. Leaders: @Korn Ferry (84), @Spencer Stuart (81) and @Robert Half (76).
+The Staffing and recruitment sector ranks 12 of 20. Top recruitment agencies in the index: @Robert Half (76) and @Adecco (59).
 
 Curious where your company stands? See the list and check your website for free:
 https://boomingventure.com/b2b-geo-index/staffing-recruitment/
@@ -737,7 +729,7 @@ Funny, really. Agencies make other brands visible. For their own name, those lis
 
 This comes from the December B2B GEO Index. Every month we measure which companies AI recommends, and how well AI can read their websites.
 
-Market research ranks 7 of the 20 sectors we measured. Leaders: @Ipsos (86), @Kantar (72) and @Omnicom (66).
+The Advertising and market research sector ranks 7 of 20. Top market research firms in the index: @Ipsos (86) and @Kantar (72).
 
 See the full list and check your own website for free:
 https://boomingventure.com/b2b-geo-index/advertising-market-research/
@@ -752,19 +744,19 @@ Why now: Technical marketers who quickly see what this is worth.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/en/geo-index-hosting-and-data-centers-december-2026-en.mp4
 
-Ask AI for a hosting provider, and OVHcloud rarely comes up. Even though its website is excellent.
+Ask AI for a cloud hosting provider, and OVHcloud rarely comes up. Even though its website is excellent.
 
 OVHcloud came up in 2 of 12 answers. Its website scores 94 out of 100.
 
 Hetzner has an even better website. Named 6 times, never first.
 
-Cloudflare gets both right: a top website, and first in all 12 answers.
+DigitalOcean, in the same field, came up 11 times. First every time.
 
 AI bases its answer here mostly on atlantic.net, guideflow.com and fastly.com.
 
 We saw this in the first B2B GEO Index. Every month we ask ChatGPT, Claude, Gemini and Perplexity which companies they recommend.
 
-Hosting ranks 2 of the 20 sectors we measured. Leaders: @Cloudflare (91), @Fastly (86) and @Digital Realty (80).
+The Hosting and data centers sector ranks 2 of 20. Top cloud hosting providers in the index: @DigitalOcean (80) and @Hetzner (68).
 
 Curious where your company stands? See the list and check your website for free:
 https://boomingventure.com/b2b-geo-index/hosting-data-centers/
@@ -777,9 +769,9 @@ Why now: Well-known names, so good reach.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/en/geo-index-banking-and-payments-december-2026-en.mp4
 
-Ask AI for a payment provider, and Worldline never comes up. Not once in 12 answers.
+Ask AI for a payment provider for online businesses, and Worldline never comes up. Not once in 12 answers.
 
-Its website is good. Checkout.com has a better one and was named 3 times.
+Its website is good. Checkout.com, in the same field, has a better one and was named 3 times.
 
 Stripe shows up in all 12 answers and comes first in 11.
 
@@ -787,7 +779,7 @@ AI bases its answer here mostly on nerdwallet.com and airwallex.com.
 
 This comes from the December B2B GEO Index. Every month we measure which companies AI recommends, and how well AI can read their websites.
 
-Payments ranks 15 of the 20 sectors we measured. Leaders: @Stripe (86), @PayPal (71) and @JPMorgan Chase (69).
+The Banking and payments sector ranks 15 of 20. Top payment providers in the index: @Stripe (86) and @PayPal (71).
 
 See the full list and check your own website for free:
 https://boomingventure.com/b2b-geo-index/banking-payments/
@@ -802,17 +794,17 @@ Why now: Household names with zero mentions. A strong hook.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/en/geo-index-insurance-december-2026-en.mp4
 
-Ask AI for an insurer, and AXA and Generali never come up. Not once in 12 answers.
+Ask AI for business insurance, and AXA and Generali never come up. Not once in 12 answers.
 
 Both have decent websites and a Wikipedia page.
 
-Coface shows up in all 12 answers. Chubb comes first in 11.
+Chubb, in the same field, came up in 11 of 12 answers. First every time.
 
 AI bases its answer here mostly on comparison sites, like insurify.com, plus Wikipedia.
 
 We saw this in the first B2B GEO Index. Every month we ask ChatGPT, Claude, Gemini and Perplexity which companies they recommend.
 
-Insurance ranks 13 of the 20 sectors we measured. Leaders: @Coface (85), @Swiss Re (76) and @Munich Re (75).
+The Insurance sector ranks 13 of 20. Top business insurers in the index: @Chubb (70).
 
 Curious where your company stands? See the list and check your website for free:
 https://boomingventure.com/b2b-geo-index/insurance/
@@ -825,17 +817,17 @@ Why now: Smaller sector, strong names. Mostly reach.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/en/geo-index-professional-publishing-december-2026-en.mp4
 
-Ask AI for a research and publishing firm, and Forrester is almost always there. But almost never first.
+Ask AI for a research and advisory firm, and Forrester almost always comes up. But almost never first. Gartner is.
 
-Forrester came up in 11 of 12 answers. First only once. And it has one of the best websites in the sector.
+Forrester came up in 11 of 12 answers. First only once.
 
-Thomson Reuters comes first in 10 of 12.
+Gartner was in all 12, and first in 11. With a much weaker website: 30 against Forrester's 90.
 
 AI bases its answer here mostly on gaugius.com and Wikipedia. Several other sites it uses just collect lists of statistics.
 
 This comes from the December B2B GEO Index. Every month we measure which companies AI recommends, and how well AI can read their websites.
 
-Professional publishing ranks 6 of the 20 sectors we measured. Leaders: @Thomson Reuters (85), @Forrester (84) and @Informa (79).
+The Professional publishing sector ranks 6 of 20. Top research and advisory firms in the index: @Forrester (84) and @Gartner (57).
 
 See the full list and check your own website for free:
 https://boomingventure.com/b2b-geo-index/professional-publishing/
@@ -848,19 +840,19 @@ Why now: Big names, rarely named. Good reach.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/en/geo-index-telecommunications-december-2026-en.mp4
 
-Ask AI for a business telecom provider, and Telefónica and Colt never come up. Vodafone just twice.
+Ask AI for a business telecom provider, and Telefónica never comes up. Vodafone just twice.
 
-Deutsche Telekom, BT and Orange Business: once each.
+Deutsche Telekom, BT and Orange Business: once each, in 12 answers.
 
 Most of them have good websites. Telefónica scores 82 out of 100.
 
-Twilio was named in 8 of 12 answers.
+So the big names barely come up when buyers ask AI.
 
 AI bases its answer here mostly on tech media, like zdnet.com.
 
 We saw this in the first B2B GEO Index. Every month we ask ChatGPT, Claude, Gemini and Perplexity which companies they recommend.
 
-Telecom ranks 17 of the 20 sectors we measured. Leaders: @Twilio (72), @Sinch (64) and @Zayo (58).
+The Telecommunications sector ranks 17 of 20.
 
 Curious where your company stands? See the list and check your website for free:
 https://boomingventure.com/b2b-geo-index/telecommunications/
@@ -883,7 +875,7 @@ AI bases its answer here mostly on market report and statistics sites. If those 
 
 This comes from the December B2B GEO Index. Every month we measure which companies AI recommends, and how well AI can read their websites.
 
-Testing and inspection ranks 5 of the 20 sectors we measured. Leaders: @Bureau Veritas (80), @Intertek (70) and @AECOM (68).
+The Engineering, testing and inspection sector ranks 5 of 20. Top testing and inspection firms in the index: @Bureau Veritas (80), @Intertek (70) and @SGS (64).
 
 See the full list and check your own website for free:
 https://boomingventure.com/b2b-geo-index/engineering-testing-inspection/
@@ -896,15 +888,17 @@ Why now: Large sector, few marketers who follow this.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/en/geo-index-wholesale-december-2026-en.mp4
 
-Ask AI for a wholesaler, and Würth never comes up. Not once in 12 answers.
+Ask AI for an industrial supplies distributor, and Würth never comes up. Not once in 12 answers.
 
-Grainger shows up in all 12 and comes first every time. Brenntag also shows up in all 12, and comes first in 11.
+Grainger, in the same field, shows up in all 12 and comes first every time.
+
+Fastenal is in all 12 too, but never first.
 
 AI bases its answer here mostly on revenuebase.ai, naw.org and Wikipedia.
 
 We saw this in the first B2B GEO Index. Every month we ask ChatGPT, Claude, Gemini and Perplexity which companies they recommend.
 
-Wholesale ranks 14 of the 20 sectors we measured. Leaders: @Rexel (84), @Sonepar (75) and @Brenntag (64).
+The Wholesale sector ranks 14 of 20. Top industrial supplies distributors in the index: @Fastenal (64) and @Grainger (64).
 
 Curious where your company stands? See the list and check your website for free:
 https://boomingventure.com/b2b-geo-index/wholesale/
@@ -927,7 +921,7 @@ Flexport shows up in all 12 answers and comes first every time.
 
 This comes from the December B2B GEO Index. Every month we measure which companies AI recommends, and how well AI can read their websites.
 
-Logistics ranks 4 of the 20 sectors we measured. Leaders: @Kuehne+Nagel (88), @Flexport (87) and @Maersk (87).
+The Transport and logistics sector ranks 4 of 20. Leaders across the sector: @Kuehne+Nagel (88), @Flexport (87) and @Maersk (87).
 
 See the full list and check your own website for free:
 https://boomingventure.com/b2b-geo-index/transport-logistics/
@@ -940,19 +934,19 @@ Why now: Industrial firms. Mostly reach.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/en/geo-index-machinery-december-2026-en.mp4
 
-Ask AI for machinery makers, and Lam Research always comes up. But never first.
+Ask AI for semiconductor equipment, and Lam Research always comes up. But never first. Applied Materials is.
 
-Lam Research showed up in all 12 answers about its field. Never first.
+Lam Research showed up in all 12 answers. Never first.
 
-Atlas Copco also showed up in all 12 about its field. And first every time.
+Applied Materials, in the same field, was in all 12 too. First in 11.
 
-Kaeser and KLA: 11 of 12, never first.
+KLA: 11 of 12, never first.
 
 Being named is step one. The first name is where a buyer starts reading.
 
 We saw this in the first B2B GEO Index. Every month we ask ChatGPT, Claude, Gemini and Perplexity which companies they recommend.
 
-Machinery ranks 3 of the 20 sectors we measured. Leaders: @Lam Research (84), @Atlas Copco (82) and @Kaeser (75).
+The Machinery sector ranks 3 of 20. Top semiconductor equipment makers in the index: @Lam Research (84), @Tokyo Electron (69) and @Applied Materials (64).
 
 Curious where your company stands? See the list and check your website for free:
 https://boomingventure.com/b2b-geo-index/machinery/
@@ -975,7 +969,7 @@ AI bases its answer here mostly on market research and supplier sites, like thom
 
 This comes from the December B2B GEO Index. Every month we measure which companies AI recommends, and how well AI can read their websites.
 
-Electronics ranks 9 of the 20 sectors we measured. Leaders: @Texas Instruments (88), @Infineon (84) and @Renesas (83).
+The Electronics and electrical equipment sector ranks 9 of 20. Top chip makers in the index: @Texas Instruments (88), @Infineon (84) and @Renesas (83).
 
 See the full list and check your own website for free:
 https://boomingventure.com/b2b-geo-index/electronics/
@@ -988,17 +982,19 @@ Why now: Striking, but few companies that buy help with this.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/en/geo-index-energy-december-2026-en.mp4
 
-Ask AI for an energy company, and 5 of the 10 energy companies in our list never come up. RWE and Vattenfall included.
+Ask AI for an energy supplier for businesses, and RWE, Vattenfall and Iberdrola never come up. Not once in 12 answers.
 
-RWE, Statkraft, Enel, Vattenfall and Iberdrola: 0 of 12 answers each. RWE even has a good website.
+Statkraft and Enel: also 0. That is 5 of the 9 energy suppliers in our list.
 
-Ørsted shows up in all 12 and comes first in 11.
+RWE even has a good website.
+
+EDF, in the same field, came up in 9 of 12 answers.
 
 AI bases its answer here mostly on Wikipedia and comparison sites.
 
 We saw this in the first B2B GEO Index. Every month we ask ChatGPT, Claude, Gemini and Perplexity which companies they recommend.
 
-Energy ranks 18 of the 20 sectors we measured. Leaders: @Ørsted (65), @Engie (64) and @TotalEnergies (54).
+The Energy sector ranks 18 of 20. Top business energy suppliers in the index: @TotalEnergies (54) and @EDF (53).
 
 Curious where your company stands? See the list and check your website for free:
 https://boomingventure.com/b2b-geo-index/energy/
@@ -1019,7 +1015,7 @@ Arkema and Lanxess have good websites. Each was named only once in 12 answers.
 
 This comes from the December B2B GEO Index. Every month we measure which companies AI recommends, and how well AI can read their websites.
 
-Chemicals ranks 16 of the 20 sectors we measured. Leaders: @BASF (72), @Evonik (66) and @Dow (64).
+The Chemicals sector ranks 16 of 20. Leaders across the sector: @BASF (72), @Evonik (66) and @Dow (64).
 
 See the full list and check your own website for free:
 https://boomingventure.com/b2b-geo-index/chemicals/
@@ -1038,11 +1034,11 @@ Airbus came first in all 12 answers. Boeing and Embraer showed up in all 12 too,
 
 The twist: Airbus has the lowest score of the three sector leaders.
 
-Scania has a good website and was named 4 times. Volvo Group 5 times.
+Among truck makers it is closer. Scania has a good website and was named 4 times. Volvo Group 5 times.
 
 We saw this in the first B2B GEO Index. Every month we ask ChatGPT, Claude, Gemini and Perplexity which companies they recommend.
 
-Aerospace ranks 10 of the 20 sectors we measured. Leaders: @Boeing (81), @Embraer (81) and @Airbus (65).
+The Vehicles, ships and aircraft sector ranks 10 of 20. Top aircraft makers in the index: @Boeing (81), @Embraer (81) and @Airbus (65).
 
 Curious where your company stands? See the list and check your website for free:
 https://boomingventure.com/b2b-geo-index/vehicles-ships-aircraft/
@@ -1065,7 +1061,7 @@ Almost half of the answers use one site: revenuebase.ai.
 
 This comes from the December B2B GEO Index. Every month we measure which companies AI recommends, and how well AI can read their websites.
 
-Civil engineering is the last of the 20 sectors we measured. Leader: @Bechtel (69).
+The Civil engineering sector is the last of the 20. Top infrastructure contractors in the index: @Bechtel (69).
 
 See the full list and check your own website for free:
 https://boomingventure.com/b2b-geo-index/civil-engineering/

@@ -5,7 +5,7 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "IT-diensten",
-   "big": "Vraag AI om een IT-bedrijf.",
+   "big": "Vraag AI om een IT-bedrijf voor maatwerksoftware.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -17,7 +17,7 @@
   },
   "s1": {
    "big": "0 keer",
-   "txt": "noemde AI Centric, in 12 antwoorden. Terwijl de website 98 van de 100 scoort.",
+   "txt": "noemde AI Centric, in 12 antwoorden. Info Support, ook maatwerksoftware: 11 keer.",
    "src": "Bron: B2B GEO Index, december 2026",
    "q": "Een goede website is niet genoeg."
   },
@@ -377,7 +377,7 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Software",
-   "big": "Vraag AI om software.",
+   "big": "Vraag AI om ERP- en HR-software.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -389,7 +389,7 @@
   },
   "s1": {
    "big": "1 van 12",
-   "txt": "antwoorden noemde Unit4. Bynder, TOPdesk en Mendix stonden in alle 12 over hun vakgebied.",
+   "txt": "antwoorden noemde Unit4. AFAS, ook ERP- en HR-software: alle 12.",
    "src": "Bron: B2B GEO Index, december 2026",
    "q": "AI leunt hier op softwaregidsen."
   },
@@ -470,7 +470,7 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Reclame en marktonderzoek",
-   "big": "Vraag AI om een onderzoeksbureau.",
+   "big": "Vraag AI om een marktonderzoeksbureau.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -482,7 +482,7 @@
   },
   "s1": {
    "big": "1 van 12",
-   "txt": "antwoorden noemde Integron. Terwijl de website 85 van de 100 scoort.",
+   "txt": "antwoorden noemde Integron. Markteffect, ook marktonderzoek: 11 keer.",
    "src": "Bron: B2B GEO Index, december 2026",
    "q": "AI leest hier vooral lijstjes en vakmedia."
   },
@@ -575,7 +575,7 @@
   },
   "s1": {
    "big": "0 keer",
-   "txt": "noemde AI Nh1816, in 12 antwoorden. Terwijl de website de beste van de sector is.",
+   "txt": "noemde AI Nh1816, in 12 antwoorden. NN Group, ook verzekeraar voor bedrijven: 9 keer.",
    "src": "Bron: B2B GEO Index, december 2026",
    "q": "AI leest hier vooral reviews."
   },
@@ -656,7 +656,7 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Machinebouw",
-   "big": "Vraag AI om een machinebouwer.",
+   "big": "Vraag AI om een machinebouwer voor de voedselindustrie.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -668,7 +668,7 @@
   },
   "s1": {
    "big": "0 van 16",
-   "txt": "antwoorden noemde Moba. ASML stond in alle 16, steeds als eerste.",
+   "txt": "antwoorden noemde Moba. Meyn en Rademaker, ook voedselmachines: 7 en 6 keer.",
    "src": "Bron: B2B GEO Index, december 2026",
    "q": "Een betere website is geen garantie."
   },
@@ -842,7 +842,7 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Groothandel",
-   "big": "Vraag AI om een groothandel.",
+   "big": "Vraag AI om een industriële groothandel.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -854,7 +854,7 @@
   },
   "s1": {
    "big": "0 keer",
-   "txt": "noemde AI Van Leeuwen Buizen, in 12 antwoorden. Ondanks een goede website en Wikipedia.",
+   "txt": "noemde AI Van Leeuwen Buizen, in 12 antwoorden. ERIKS, zelfde vak: 11 keer.",
    "src": "Bron: B2B GEO Index, december 2026",
    "q": "AI leest hier vooral bedrijvengidsen."
   },
@@ -935,7 +935,7 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Hosting en datacenters",
-   "big": "Vraag AI om een hostingbedrijf.",
+   "big": "Vraag AI om een webhoster.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -1121,7 +1121,7 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Ingenieurs, testen en keuren",
-   "big": "Vraag AI om een ingenieursbureau.",
+   "big": "Vraag AI om een keuringsinstelling.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -1133,7 +1133,7 @@
   },
   "s1": {
    "big": "12 tegen 1",
-   "txt": "Zo vaak noemde AI Arcadis en Normec. Terwijl Normec de betere website heeft.",
+   "txt": "Zo vaak noemde AI Kiwa en Normec. Terwijl Normec de betere website heeft.",
    "src": "Bron: B2B GEO Index, december 2026",
    "q": "AI haalt hier veel bij de overheid."
   },
@@ -1214,7 +1214,7 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Transport en logistiek",
-   "big": "Vraag AI om een logistiek bedrijf.",
+   "big": "Vraag AI om een vervoerder.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -1225,8 +1225,8 @@
    "ask": "Staat jouw bedrijf ertussen?"
   },
   "s1": {
-   "big": "12 tegen 3",
-   "txt": "Zo vaak noemde AI Portbase en Ewals Cargo Care. Allebei een website van 90 van de 100.",
+   "big": "3 van 12",
+   "txt": "antwoorden noemde Ewals Cargo Care. Terwijl de website 90 van de 100 scoort.",
    "src": "Bron: B2B GEO Index, december 2026",
    "q": "Genoemd worden komt van wat anderen schrijven."
   },
@@ -1307,7 +1307,7 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Elektronica en elektrotechniek",
-   "big": "Vraag AI om een elektronicabedrijf.",
+   "big": "Vraag AI om een leverancier van laadpalen.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -1319,7 +1319,7 @@
   },
   "s1": {
    "big": "0 van 16",
-   "txt": "antwoorden noemde Heliox. NXP stond in alle 16, steeds als eerste.",
+   "txt": "antwoorden noemde Heliox. Alfen, ook laadpalen: 13 keer.",
    "src": "Bron: B2B GEO Index, december 2026",
    "q": "AI leest hier veel verschillende sites."
   },
@@ -1507,7 +1507,7 @@
    "big": "0 keer",
    "txt": "stond Sdu bovenaan, in 12 antwoorden. Wolters Kluwer 12 keer.",
    "src": "Bron: B2B GEO Index, december 2026",
-   "q": "Ook met de beste website van de sector."
+   "q": "Ook met de beste website van alle vakuitgevers."
   },
   "s4": {
    "h": "Vakinformatie en uitgeverijen",
@@ -1772,7 +1772,7 @@
   "tag": "B2B GEO Index · december 2026",
   "s0": {
    "pill": "Voertuigen, schepen en vliegtuigen",
-   "big": "Vraag AI om een scheepsbouwer.",
+   "big": "Vraag AI om een scheepswerf.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -1784,9 +1784,9 @@
   },
   "s1": {
    "big": "16 van 16",
-   "txt": "keer noemde AI Damen Shipyards als eerste. VDL Groep ook.",
+   "txt": "keer noemde AI Damen Shipyards als eerste.",
    "src": "Bron: B2B GEO Index, december 2026",
-   "q": "Allebei een sterke website en Wikipedia."
+   "q": "Sterke website, plus een Wikipedia-pagina."
   },
   "s4": {
    "h": "Voertuigen, schepen en vliegtuigen",
@@ -1865,7 +1865,7 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Software",
-   "big": "Ask AI for software.",
+   "big": "Ask AI for project management software.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -1877,9 +1877,9 @@
   },
   "s1": {
    "big": "5 of 12",
-   "txt": "AI answers named monday.com. Its website scores 100 out of 100.",
+   "txt": "AI answers named monday.com. Atlassian, same field: 12 of 12.",
    "src": "Source: B2B GEO Index, December 2026",
-   "q": "HubSpot: in all 12, first every time."
+   "q": "Both have a perfect website."
   },
   "s4": {
    "h": "Software",
@@ -2051,7 +2051,7 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Management consulting",
-   "big": "Ask AI for a consultancy.",
+   "big": "Ask AI for a strategy consultancy.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -2063,9 +2063,9 @@
   },
   "s1": {
    "big": "3 of 12",
-   "txt": "AI answers named Roland Berger. Deloitte showed up in all 12.",
+   "txt": "AI answers named Roland Berger. McKinsey, same field: 10 of 12.",
    "src": "Source: B2B GEO Index, December 2026",
-   "q": "Even with a good website."
+   "q": "Even with a better website."
   },
   "s4": {
    "h": "Management consulting",
@@ -2237,7 +2237,7 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Staffing and recruitment",
-   "big": "Ask AI for a recruiter.",
+   "big": "Ask AI for a recruitment agency.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -2249,7 +2249,7 @@
   },
   "s1": {
    "big": "0 of 12",
-   "txt": "AI answers named PageGroup. Korn Ferry: 11 of 12.",
+   "txt": "AI answers named PageGroup. Robert Half, same field: 9 of 12.",
    "src": "Source: B2B GEO Index, December 2026",
    "q": "AI reads recruiting blogs and tools."
   },
@@ -2423,7 +2423,7 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Hosting and data centers",
-   "big": "Ask AI for a hosting provider.",
+   "big": "Ask AI for a cloud hosting provider.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -2435,9 +2435,9 @@
   },
   "s1": {
    "big": "2 of 12",
-   "txt": "AI answers named OVHcloud. Its website scores 94 out of 100.",
+   "txt": "AI answers named OVHcloud. DigitalOcean, same field: 11, first every time.",
    "src": "Source: B2B GEO Index, December 2026",
-   "q": "Cloudflare: first in all 12."
+   "q": "Even with a website scoring 94."
   },
   "s4": {
    "h": "Hosting and data centers",
@@ -2609,7 +2609,7 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Insurance",
-   "big": "Ask AI for an insurer.",
+   "big": "Ask AI for business insurance.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -2621,9 +2621,9 @@
   },
   "s1": {
    "big": "0 of 12",
-   "txt": "AI answers named AXA. Generali: also 0.",
+   "txt": "AI answers named AXA. Generali: also 0. Chubb, same field: 11.",
    "src": "Source: B2B GEO Index, December 2026",
-   "q": "Coface showed up in all 12."
+   "q": "Even with a Wikipedia page."
   },
   "s4": {
    "h": "Insurance",
@@ -2702,7 +2702,7 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Professional publishing",
-   "big": "Ask AI for a research publisher.",
+   "big": "Ask AI for a research and advisory firm.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -2714,9 +2714,9 @@
   },
   "s1": {
    "big": "1 of 12",
-   "txt": "times AI named Forrester first. It showed up in 11.",
+   "txt": "times AI named Forrester first. Gartner, same field: 11.",
    "src": "Source: B2B GEO Index, December 2026",
-   "q": "Thomson Reuters: first in 10 of 12."
+   "q": "Even with the better website."
   },
   "s4": {
    "h": "Professional publishing",
@@ -2795,7 +2795,7 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Telecommunications",
-   "big": "Ask AI for a telecom provider.",
+   "big": "Ask AI for a business telecom provider.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -2807,9 +2807,9 @@
   },
   "s1": {
    "big": "0 of 12",
-   "txt": "AI answers named Telefónica. Colt: also 0. Vodafone: 2.",
+   "txt": "AI answers named Telefónica. Vodafone: 2. Deutsche Telekom, BT and Orange: 1.",
    "src": "Source: B2B GEO Index, December 2026",
-   "q": "Twilio: 8 of 12."
+   "q": "Even with a good website."
   },
   "s4": {
    "h": "Telecommunications",
@@ -2981,7 +2981,7 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Wholesale",
-   "big": "Ask AI for a wholesaler.",
+   "big": "Ask AI for industrial supplies.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -2993,7 +2993,7 @@
   },
   "s1": {
    "big": "0 of 12",
-   "txt": "AI answers named Würth. Grainger: 12 of 12, first every time.",
+   "txt": "AI answers named Würth. Grainger, same field: 12 of 12, first every time.",
    "src": "Source: B2B GEO Index, December 2026",
    "q": "AI reads data sites and Wikipedia."
   },
@@ -3167,7 +3167,7 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Machinery",
-   "big": "Ask AI for a machine maker.",
+   "big": "Ask AI for semiconductor equipment.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -3179,9 +3179,9 @@
   },
   "s1": {
    "big": "0 of 12",
-   "txt": "times AI named Lam Research first. It showed up in all 12.",
+   "txt": "times AI named Lam Research first. Applied Materials, same field: 11.",
    "src": "Source: B2B GEO Index, December 2026",
-   "q": "Atlas Copco: first every time."
+   "q": "Buyers read the first name first."
   },
   "s4": {
    "h": "Machinery",
@@ -3353,7 +3353,7 @@
   "tag": "B2B GEO Index · December 2026",
   "s0": {
    "pill": "Energy",
-   "big": "Ask AI for an energy company.",
+   "big": "Ask AI for a business energy supplier.",
    "chips": [
     "ChatGPT",
     "Claude",
@@ -3364,10 +3364,10 @@
    "ask": "Does your company show up?"
   },
   "s1": {
-   "big": "5 of 10",
-   "txt": "energy companies in our list were never named. RWE and Vattenfall among them.",
+   "big": "5 of 9",
+   "txt": "energy suppliers in our list were never named. RWE and Vattenfall among them.",
    "src": "Source: B2B GEO Index, December 2026",
-   "q": "Ørsted: in all 12."
+   "q": "EDF, same field: 9 of 12."
   },
   "s4": {
    "h": "Energy",
