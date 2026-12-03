@@ -321,13 +321,15 @@ Waarom nu: Bekende namen, dus veel bereik.
 
 Video: https://github.com/sem-sea/Booming/raw/claude/lovable-to-wordpress-theme-lnXza/marketing/linkedin-sector-videos-december/nl/geo-index-banken-en-betalingen-december-2026-nl.mp4
 
-Vraag AI om een betaalprovider, en Adyen staat er altijd in. Maar nooit bovenaan. Daar staat Mollie.
+Vraag AI om een betaalprovider voor je webwinkel, en Mollie staat elke keer bovenaan. Ook boven Adyen.
 
-Adyen stond in alle 12 antwoorden. Mollie ook, en elke keer als eerste.
+Mollie stond in alle 12 antwoorden, en elke keer als eerste. Adyen stond er ook altijd in, maar nooit als eerste.
 
-Dat verschil is groot. De eerste naam is de naam die een inkoper het eerst leest.
+Dat is deels logisch. Adyen richt zich vooral op grote internationale bedrijven, Mollie op het mkb.
 
-Buckaroo heeft de beste website van alle betaalproviders in onze lijst. 9 keer genoemd. Ook nooit als eerste.
+Buckaroo doet wel hetzelfde als Mollie: online betalingen voor webwinkels, ook uit Nederland. Buckaroo heeft de beste website van alle betaalproviders in onze lijst: 96 tegen 67. Toch maar 9 keer genoemd. Nooit als eerste.
+
+De eerste naam is de naam die een inkoper het eerst leest.
 
 AI baseert zijn antwoord hier vooral op zakelijkbankieren.nl, onderneming.nl en financer.nl.
 
