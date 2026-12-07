@@ -6,4 +6,4 @@ Each video (version 7, 2 December 2026, plain language, every comparison checked
 Post texts for every video (plus the launch post and the December results post): `posts.md`. The music is generated in code, no licence needed.
 These replace the November sector videos in `../linkedin-sector-videos/` (website score only).
 
-Vanaf de volgende editie: muziek uit marketing/music/geo-index-theme.mp3 (zie marketing/music/README.md).
+Muziek: marketing/music/geo-index-theme.mp3 ("Booming Venture Vid Tune"), sinds 7 december 2026 onder alle video's van december (zie marketing/music/README.md).
