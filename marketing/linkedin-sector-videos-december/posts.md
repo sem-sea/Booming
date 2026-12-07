@@ -71,9 +71,9 @@ Vraag AI om een adviesbureau voor organisatie en strategie, en Berenschot staat 
 
 Berenschot stond in alle 12 antwoorden, steeds als eerste. Twynstra Gudde, ook een breed adviesbureau, in 2.
 
-Terwijl Twynstra Gudde de betere website heeft: 78 tegen 63. En een Wikipedia-pagina.
+Terwijl Twynstra Gudde de betere website heeft: 78 tegen 63.
 
-Het wordt nog gekker. Vraag je het in het Nederlands, dan raadt AI vooral buitenlandse bureaus aan. Maar 27% is Nederlands. Over alle sectoren is dat 74%.
+Het wordt nog gekker. Vraag je het in het Nederlands, dan noemt AI vooral internationale bureaus. Van de genoemde bureaus uit onze index is maar 27% Nederlands. Over alle sectoren is dat 74%.
 
 AI baseert zijn antwoord hier vooral op consultancy.nl.
 
