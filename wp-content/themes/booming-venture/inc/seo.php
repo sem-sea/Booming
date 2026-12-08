@@ -91,11 +91,9 @@ function bv_schema_identity_nodes(): array {
 		'nationality'   => [ '@type' => 'Country', 'name' => 'Netherlands' ],
 		'homeLocation'  => [ '@type' => 'Place', 'name' => 'Rotterdam, the Netherlands' ],
 		'worksFor'      => [ '@id' => $site_url . '#organization' ],
-		'founderOf'     => [
-			[ '@type' => 'Organization', 'name' => 'Booming Venture', 'url' => $site_url ],
-			[ '@type' => 'Organization', 'name' => 'VerantwoordAI', 'url' => 'https://verantwoordai.nl/' ],
-			[ '@type' => 'Organization', 'name' => 'PromptingPro' ],
-		],
+		/* No "founderOf": schema.org has no such property on Person, and the
+		 * validator flagged every page for it (Ahrefs audit, 8 December 2026).
+		 * The founder link runs the valid way: Organization.founder. */
 		'alumniOf'      => [
 			[ '@type' => 'EducationalOrganization', 'name' => 'Erasmus University Rotterdam', 'url' => 'https://www.eur.nl/' ],
 		],
@@ -435,6 +433,215 @@ add_filter( 'wpseo_schema_graph', static function ( $graph ) {
 	return is_array( $graph ) ? array_merge( $graph, bv_gi_schema_nodes() ) : $graph;
 } );
 
+/* ==================================================================
+ * Ahrefs Site Audit fixes (1.31.0, audit of 8 December 2026).
+ * ================================================================== */
+
+/**
+ * Pages that read as articles: the B2B GEO Index with its sector and
+ * method pages, UNIFY, cases, GEO pricing and the statistics page, in
+ * both languages. Ahrefs classed 33 of them as "Article" without an
+ * Article node.
+ */
+function bv_is_article_page( $post = null ): bool {
+	$post = get_post( $post );
+	if ( ! $post || 'page' !== $post->post_type ) return false;
+	$content = (string) $post->post_content;
+	if ( has_block( 'booming-venture/geo-sector', $post ) ) return true;
+	if ( has_block( 'booming-venture/geo-index', $post ) && false === strpos( $content, '"mode":"check"' ) ) return true;
+	$uri   = trim( (string) get_page_uri( $post ), '/' );
+	$paths = apply_filters( 'bv_article_page_paths', [
+		'b2b-geo-index', 'nl/b2b-geo-index',
+		'unify-framework', 'nl/unify-framework',
+		'cases', 'nl/cases',
+		'geo-pricing-netherlands', 'nl/wat-kost-geo',
+		'ai-search-b2b-statistics', 'nl/ai-zoeken-b2b-statistieken',
+	] );
+	if ( in_array( $uri, $paths, true ) ) return true;
+	/* Every child of the index: sector pages, methodology and methode. */
+	return (bool) preg_match( '#^(nl/)?b2b-geo-index/[^/]+$#', $uri );
+}
+
+/** Article node for an article-like page, linked to the Yoast graph by @id. */
+function bv_page_article_node( WP_Post $post, array $graph ): array {
+	$url  = get_permalink( $post );
+	$site = home_url( '/' );
+	$nl   = function_exists( 'bv_post_lang' ) && 'nl' === bv_post_lang( $post->ID );
+	$desc = (string) get_post_meta( $post->ID, '_yoast_wpseo_metadesc', true );
+	if ( '' === $desc && function_exists( 'bv_meta_description' ) ) $desc = bv_meta_description();
+	$head = html_entity_decode( wp_strip_all_tags( get_the_title( $post ) ), ENT_QUOTES | ENT_HTML5, 'UTF-8' );
+	$node = [
+		'@type'            => 'Article',
+		'@id'              => $url . '#article',
+		'isPartOf'         => [ '@id' => $url ],
+		'mainEntityOfPage' => [ '@id' => $url ],
+		'headline'         => mb_substr( $head, 0, 110 ),
+		'datePublished'    => get_post_time( 'c', true, $post ),
+		'dateModified'     => get_post_modified_time( 'c', true, $post ),
+		'author'           => [ '@id' => $site . '#person-ben-verschuur' ],
+		'publisher'        => [ '@id' => $site . '#organization' ],
+		'inLanguage'       => $nl ? 'nl-NL' : get_bloginfo( 'language' ),
+	];
+	if ( '' !== $desc ) $node['description'] = wp_strip_all_tags( $desc );
+	$primary = $url . '#primaryimage';
+	$has_img = (bool) array_filter( $graph, static fn( $n ) => is_array( $n ) && ( $n['@id'] ?? '' ) === $primary );
+	/* A photo of 1024 px wide when the page has no featured image: Google
+	 * wants a large image for an Article, the 160 px logo is too small. */
+	$fallback      = function_exists( 'bv_image' ) ? bv_image( 'hero' ) : bv_schema_logo_url();
+	$node['image'] = $has_img ? [ '@id' => $primary ] : ( get_the_post_thumbnail_url( $post, 'full' ) ?: $fallback );
+	return $node;
+}
+
+add_filter( 'wpseo_schema_graph', static function ( $graph ) {
+	if ( ! is_array( $graph ) ) return $graph;
+
+	/* Article for article-like pages, once. */
+	if ( is_singular( 'page' ) ) {
+		$post = get_post();
+		if ( $post && bv_is_article_page( $post ) ) {
+			$id     = get_permalink( $post ) . '#article';
+			$exists = (bool) array_filter( $graph, static fn( $n ) => is_array( $n ) && ( $n['@id'] ?? '' ) === $id );
+			if ( ! $exists ) $graph[] = bv_page_article_node( $post, $graph );
+		}
+	}
+
+	/* dateModified on every Article and WebPage. Yoast leaves it out when a
+	 * post was never edited after publishing; then it equals datePublished. */
+	foreach ( $graph as $i => $n ) {
+		if ( ! is_array( $n ) || empty( $n['datePublished'] ) || ! empty( $n['dateModified'] ) ) continue;
+		$types = (array) ( $n['@type'] ?? [] );
+		if ( array_intersect( $types, [ 'Article', 'BlogPosting', 'WebPage', 'CollectionPage', 'AboutPage', 'ContactPage', 'FAQPage' ] ) ) {
+			$graph[ $i ]['dateModified'] = $n['datePublished'];
+		}
+	}
+	return $graph;
+}, 20 );
+
+/* article:modified_time for posts never edited after publishing (Yoast
+ * leaves the tag out when it equals the publish time). */
+add_action( 'wp_head', static function () {
+	if ( ! defined( 'WPSEO_VERSION' ) || ! is_singular( 'post' ) ) return;
+	$post = get_post();
+	if ( ! $post || $post->post_date_gmt !== $post->post_modified_gmt ) return;
+	printf( '<meta property="article:modified_time" content="%s" />' . "\n", esc_attr( get_post_modified_time( 'c', true, $post ) ) );
+}, 2 );
+
+/**
+ * Titles over 70 characters (149 pages in the audit). Only titles that
+ * are too long change; the rest stay as they are.
+ *  1. Drop the " - Booming Venture" suffix.
+ *  2. Sector pages: drop ": ranking and checks" / ": ranglijst en checks".
+ *  3. Still too long: a written short title per slug.
+ * The brand comes back when it still fits within 70 characters.
+ */
+function bv_short_titles(): array {
+	return [
+		'ai-crawler-checklist-b2b-website'                => 'Can ChatGPT read your website? 12-point AI crawler checklist',
+		'checklist-ai-crawlers-b2b-website'               => 'Kan ChatGPT je website lezen? Checklist voor AI-crawlers',
+		'gemini-ai-zoeken-b2b-citaties'                   => 'Welke bronnen Gemini citeert en wat B2B-merken moeten doen',
+		'ai-visibility-check'                             => 'Free AI visibility check for your website | B2B GEO Index',
+		'audit-ai-visibility-without-paying-profound'     => 'How to audit AI visibility without paying for Profound',
+		'incrementality-testing-geo-holdout-playbook'     => 'Incrementality Testing on Meta and Google: Geo-Holdout Playbook',
+		'what-premium-actually-means-d2c'                 => "What 'Premium' Actually Means in D2C Marketing",
+		'killing-ad-fatigue-2026-refresh-cadence'         => 'Ad Fatigue: A 2026 Refresh Cadence for Meta, TikTok and YouTube',
+		'ai-creative-100-variants-no-slop'                => 'AI Creative for D2C: 100 Ad Variants a Week Without AI Slop',
+		'ai-replacing-marketing-hire-saas'                => 'Where AI Replaces a Marketing Hire in SaaS Teams Under 50',
+		'advantage-plus-vs-performance-max-vs-pinterest'  => 'Advantage+ vs Performance Max vs Pinterest Performance+ (2026)',
+		'b2b-saas-demand-gen-stack-2026'                  => 'The 2026 B2B SaaS Demand Gen Stack: What Generates Pipeline',
+		'premium-pdp-audit-20-brands'                     => 'Premium D2C PDP: A Conversion Audit of 20 Brands',
+		'get-cited-by-chatgpt-d2c-best-of'                => "How D2C Brands Get Mentioned by ChatGPT in 'Best Of' Answers",
+		'scaling-premium-d2c-1m-to-10m'                   => 'The Real Cost of Scaling a Premium D2C Brand from 1M to 10M EUR',
+		'product-led-content-saas-2026'                   => 'Product-Led Content: How SaaS Generates Demand Without Outbound',
+		'ai-verordening-b2b-marketingteams'               => 'AI-verordening en B2B-marketing: wat geldt sinds 2 augustus 2026',
+		'content-freshness-ai-search-b2b'                 => 'Content freshness and AI search: how often to update B2B pages',
+		'ai-visibility-tools-compared-peec-otterly-profound' => 'AI visibility tools compared: Peec AI, Otterly.ai and Profound',
+		'foute-ai-antwoorden-over-je-bedrijf'             => 'Als AI je bedrijf verkeerd beschrijft: correctieplan voor B2B',
+		'g2-reddit-wikipedia-matter-more-than-blog'       => 'Why G2, Reddit and Wikipedia Beat Your Blog for LLM Citations',
+		'pipeline-forecasting-ai-saas'                    => 'Pipeline Forecasting With AI for Sales Cycles of 90+ Days',
+		'multi-touch-attribution-b2b-mostly-theatre'      => 'Multi-Touch Attribution for B2B SaaS Is Mostly Theatre',
+		'schema-markup-ecommerce-2026'                    => 'Schema Markup for Premium Ecommerce in the AI Search Era',
+		'geo-aeo-seo-definitions-2026'                    => 'GEO vs AEO vs SEO: A Working Definition for 2026',
+		'prompt-library-performance-marketers'            => 'Prompt Libraries for Performance Marketers: 40 Tested Prompts',
+		'linkedin-ai-citaties-b2b'                        => 'LinkedIn en AI-citaties: wat B2B-experts moeten posten',
+		'eigen-onderzoek-leadmagneet-ai-citaties'         => 'Eigen onderzoek als leadmagneet: leads en AI-citaties tegelijk',
+		'ai-agents-marketing-2026'                        => 'AI Agents in Marketing: What They Can Run Autonomously in 2026',
+		'saas-pricing-page-patterns-2026'                 => 'Pricing Page Optimization for B2B SaaS: 12 Patterns That Work',
+		'email-sms-premium-d2c-flows'                     => 'Email and SMS Retention Flows for Premium D2C Brands',
+		'eu-ai-act-b2b-marketing-teams'                   => 'EU AI Act for B2B marketing teams: what applies since 2 August 2026',
+		'ai-zichtbaarheid-tools-vergeleken'               => 'Tools voor AI-zichtbaarheid vergeleken: Peec AI, Otterly en Profound',
+		'merkvermeldingen-vs-backlinks-ai-zichtbaarheid'  => 'Merkvermeldingen of backlinks: wat werkt voor AI-zichtbaarheid',
+		'clv-modelling-premium-d2c-cohort'                => 'CLV Modelling for Premium D2C: A Cohort-Based Approach',
+		'saas-lifecycle-email-14-sequences'               => 'Lifecycle Email Automation for SaaS Onboarding: 14 Sequences',
+		'dark-social-dark-funnel-saas-2026'               => 'Dark Social and the Dark Funnel: How B2B SaaS Buyers Find You',
+		'wholesale-retail-d2c-when-to-open'               => 'Wholesale and Retail for Premium D2C: When to Open Distribution',
+		'mmm-d2c-under-20m-when-it-pays-off'              => 'Marketing Mix Modeling for D2C Brands Under 20M EUR',
+		'verdiende-media-ai-zichtbaarheid-b2b'            => 'Verdiende media voor AI-zichtbaarheid van B2B-merken',
+		'nrr-saas-marketing-influences'                   => "Net Revenue Retention: The SaaS Metric Marketing Doesn't Influence",
+		'brand-building-performance-marketers-2026'       => 'Brand Building for Performance Marketers: Allocating 20% to Brand',
+		'founder-thought-leadership-saas-pipeline-system' => 'Founder Thought Leadership That Generates SaaS Pipeline',
+		'actuele-content-ai-zoekmachines-b2b'             => "Actuele content en AI-zoekmachines: hoe vaak pagina's bijwerken",
+		'linkedin-ads-saas-2026-benchmarks'               => 'LinkedIn Ads for B2B SaaS: 2026 CPM, CTR and Conversion Benchmarks',
+	];
+}
+
+function bv_shorten_title( string $title, string $slug = '' ): string {
+	$max   = (int) apply_filters( 'bv_title_max_length', 70 );
+	$plain = html_entity_decode( $title, ENT_QUOTES | ENT_HTML5, 'UTF-8' );
+	if ( mb_strlen( $plain ) <= $max ) return $title;
+	$brand = ' - Booming Venture';
+	$t     = preg_replace( '/\s[-|]\sBooming Venture$/u', '', $plain );
+	if ( mb_strlen( $t ) > $max ) {
+		$t = preg_replace( '/: (?:ranking and checks|ranglijst en checks)( \| B2B GEO Index)$/u', '$1', $t );
+	}
+	$map = bv_short_titles();
+	if ( mb_strlen( $t ) > $max && '' !== $slug && isset( $map[ $slug ] ) ) {
+		$t = $map[ $slug ];
+	}
+	if ( mb_strlen( $t ) > $max ) {
+		/* Last resort for titles written later: cut at a word boundary. */
+		$t = rtrim( mb_substr( $t, 0, $max - 3 ) );
+		$t = preg_replace( '/\s+\S*$/u', '', $t ) . '...';
+	}
+	if ( false === strpos( $t, '|' ) && mb_strlen( $t . $brand ) <= $max ) $t .= $brand;
+	return $t;
+}
+
+add_filter( 'wpseo_title', static function ( $title ) {
+	if ( ! is_string( $title ) || '' === $title ) return $title;
+	$slug = is_singular() ? (string) get_post_field( 'post_name', get_queried_object_id() ) : '';
+	return bv_shorten_title( $title, $slug );
+}, 20 );
+
+/* Form pages (/aanvraag/, /enquiry/): no content of their own and no
+ * internal links, so out of the index and the sitemap. They keep working
+ * for every link in mails and ads. */
+function bv_form_page_ids(): array {
+	$ids = [];
+	foreach ( (array) apply_filters( 'bv_form_page_paths', [ 'aanvraag', 'enquiry' ] ) as $path ) {
+		$p = get_page_by_path( $path );
+		if ( $p ) $ids[] = (int) $p->ID;
+	}
+	return $ids;
+}
+add_filter( 'wpseo_robots', static function ( $robots ) {
+	return ( is_page() && in_array( get_queried_object_id(), bv_form_page_ids(), true ) ) ? 'noindex, follow' : $robots;
+} );
+add_filter( 'wpseo_exclude_from_sitemap_by_post_ids', static function ( $ids ) {
+	return array_values( array_unique( array_merge( array_map( 'intval', (array) $ids ), bv_form_page_ids() ) ) );
+} );
+
+/* Old "service" posts from the first site build: no links point to them
+ * and /services/ has the current offer. 301 there, out of the sitemap. */
+add_filter( 'wpseo_sitemap_exclude_post_type', static function ( $excluded, $post_type ) {
+	return 'service' === $post_type ? true : $excluded;
+}, 10, 2 );
+add_action( 'template_redirect', static function () {
+	if ( is_singular( 'service' ) ) {
+		wp_safe_redirect( home_url( '/services/' ), 301 );
+		exit;
+	}
+}, 2 );
+
 /* Canonical for paged archives / search. */
 add_action( 'wp_head', 'rel_canonical' );
 
@@ -464,8 +671,9 @@ function bv_extract_faq_from_content( string $html ): array {
 	}
 	$out = [];
 	foreach ( $matches as $m2 ) {
-		$q = trim( wp_strip_all_tags( $m2[1] ) );
-		$a = trim( wp_strip_all_tags( $m2[2] ) );
+		/* Decode entities: "P&amp;L" in JSON-LD failed Google's rich results check. */
+		$q = trim( html_entity_decode( wp_strip_all_tags( $m2[1] ), ENT_QUOTES | ENT_HTML5, 'UTF-8' ) );
+		$a = trim( html_entity_decode( wp_strip_all_tags( $m2[2] ), ENT_QUOTES | ENT_HTML5, 'UTF-8' ) );
 		if ( $q && $a ) $out[] = [ $q, $a ];
 	}
 	return $out;

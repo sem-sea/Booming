@@ -87,6 +87,73 @@ function bv_apply_htaccess_cache(): string {
 }
 
 /* ------------------------------------------------------------------
+ * 3b. Gzip compression via mod_deflate (1.31.0). The Ahrefs audit of
+ *     8 December 2026 found no compression on any page (143 KB HTML per
+ *     page). STRATO and IONOS support DEFLATE in .htaccess. Both modules
+ *     are checked with IfModule, so a server without them ignores the
+ *     block. Written once from WP-Cron (never during a visit), then the
+ *     site is checked and the block removed again on any doubt.
+ * ------------------------------------------------------------------ */
+const BV_HTACCESS_DEFLATE_VERSION = '1';
+
+function bv_htaccess_deflate_rules(): array {
+	return [
+		'<IfModule mod_deflate.c>',
+		'<IfModule mod_filter.c>',
+		'AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript',
+		'AddOutputFilterByType DEFLATE application/javascript application/x-javascript application/json application/ld+json',
+		'AddOutputFilterByType DEFLATE application/xml application/xhtml+xml application/rss+xml application/atom+xml',
+		'AddOutputFilterByType DEFLATE image/svg+xml image/x-icon font/ttf font/otf',
+		'</IfModule>',
+		'</IfModule>',
+	];
+}
+
+function bv_apply_htaccess_deflate(): string {
+	if ( ! function_exists( 'insert_with_markers' ) ) require_once ABSPATH . 'wp-admin/includes/misc.php';
+	if ( ! function_exists( 'get_home_path' ) ) require_once ABSPATH . 'wp-admin/includes/file.php';
+	global $is_apache;
+	if ( empty( $is_apache ) ) return 'skipped: not apache';
+	$file = get_home_path() . '.htaccess';
+	if ( ! file_exists( $file ) || ! wp_is_writable( $file ) ) return 'skipped: .htaccess not writable';
+
+	if ( ! insert_with_markers( $file, 'BoomingVenture compression', bv_htaccess_deflate_rules() ) ) return 'skipped: write failed';
+
+	$probe = BV_THEME_URI . '/assets/fonts/OFL.txt?bvprobe=' . time();
+	$res   = wp_remote_get( $probe, [ 'timeout' => 10, 'sslverify' => false, 'redirection' => 2 ] );
+	$code  = is_wp_error( $res ) ? 0 : (int) wp_remote_retrieve_response_code( $res );
+	$home  = wp_remote_get( home_url( '/?bvprobe=' . time() ), [ 'timeout' => 15, 'sslverify' => false, 'redirection' => 2, 'headers' => [ 'Accept-Encoding' => 'gzip' ] ] );
+	$hcode = is_wp_error( $home ) ? 0 : (int) wp_remote_retrieve_response_code( $home );
+	$body  = is_wp_error( $home ) ? '' : (string) wp_remote_retrieve_body( $home );
+
+	/* WordPress decodes gzip itself, so a readable page means it works. */
+	if ( 200 !== $code || 200 !== $hcode || false === stripos( $body, '</html>' ) ) {
+		insert_with_markers( $file, 'BoomingVenture compression', [] );
+		return "reverted: probe {$code}, home {$hcode}";
+	}
+	$enc = is_wp_error( $home ) ? '' : (string) wp_remote_retrieve_header( $home, 'content-encoding' );
+	return 'applied' . ( $enc ? ", encoding {$enc}" : ', no encoding seen' );
+}
+
+add_action( 'bv_apply_htaccess_deflate', static function () {
+	$status   = bv_apply_htaccess_deflate();
+	$attempts = (int) get_option( 'bv_htaccess_deflate_attempts', 0 ) + 1;
+	update_option( 'bv_htaccess_deflate_status', $status . ' @ ' . gmdate( 'c' ), false );
+	update_option( 'bv_htaccess_deflate_attempts', $attempts, false );
+	/* A revert can be a busy moment on the host: try three times in all. */
+	if ( 0 !== strpos( $status, 'reverted' ) || $attempts >= 3 ) {
+		update_option( 'bv_htaccess_deflate_version', BV_HTACCESS_DEFLATE_VERSION, false );
+	}
+} );
+
+add_action( 'init', static function () {
+	if ( get_option( 'bv_htaccess_deflate_version' ) === BV_HTACCESS_DEFLATE_VERSION ) return;
+	if ( ! wp_next_scheduled( 'bv_apply_htaccess_deflate' ) ) {
+		wp_schedule_single_event( time() + 60, 'bv_apply_htaccess_deflate' );
+	}
+} );
+
+/* ------------------------------------------------------------------
  * 4. The homepage has no images above the fold (the hero is text), so
  *    every image there may load lazily. Elsewhere keep the core default.
  * ------------------------------------------------------------------ */

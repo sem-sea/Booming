@@ -1109,6 +1109,56 @@ function bv_gi_pdf_render_sector( array $s, bool $nl ): string {
 	return $pdf->Output( 'S' );
 }
 
+/* ------------------------------------------------------------------ sector PDF cache */
+
+/*
+ * Sector reports are the same for everyone, so each one is built once per
+ * day and data version and then served from a file (1.31.0). Building them
+ * on every request made the host answer 503 while Ahrefs crawled about 80
+ * of them (audit of 8 December 2026). The key holds the sector data, the
+ * language and today's date, because the report prints "made on <date>".
+ */
+function bv_gi_pdf_cache_dir(): string {
+	$up = wp_upload_dir( null, false );
+	return empty( $up['error'] ) ? trailingslashit( $up['basedir'] ) . 'bv-gi-pdf' : '';
+}
+
+function bv_gi_pdf_cache_file( array $s, bool $nl ): string {
+	$dir = bv_gi_pdf_cache_dir();
+	if ( '' === $dir ) return '';
+	$key = md5( wp_json_encode( $s ) . '|' . ( $nl ? 'nl' : 'en' ) . '|' . wp_date( 'Y-m-d' ) . '|' . BV_THEME_VERSION );
+	return $dir . '/sector-' . $key . '.pdf';
+}
+
+function bv_gi_pdf_cache_get( array $s, bool $nl ): ?string {
+	$file = bv_gi_pdf_cache_file( $s, $nl );
+	if ( '' === $file || ! is_readable( $file ) ) return null;
+	$pdf = file_get_contents( $file ); // phpcs:ignore WordPress.WP.AlternativeFunctions
+	return ( is_string( $pdf ) && 0 === strpos( $pdf, '%PDF' ) ) ? $pdf : null;
+}
+
+function bv_gi_pdf_cache_put( array $s, bool $nl, string $pdf ): void {
+	$file = bv_gi_pdf_cache_file( $s, $nl );
+	if ( '' === $file || 0 !== strpos( $pdf, '%PDF' ) ) return;
+	$dir = dirname( $file );
+	if ( ! is_dir( $dir ) && ! wp_mkdir_p( $dir ) ) return;
+	if ( ! file_exists( $dir . '/index.php' ) ) {
+		file_put_contents( $dir . '/index.php', "<?php\n// Silence is golden.\n" ); // phpcs:ignore WordPress.WP.AlternativeFunctions
+	}
+	/* Clear reports from earlier days so the folder stays small. */
+	foreach ( (array) glob( $dir . '/sector-*.pdf' ) as $old ) {
+		if ( is_string( $old ) && filemtime( $old ) < time() - 2 * DAY_IN_SECONDS ) {
+			wp_delete_file( $old );
+		}
+	}
+	$tmp = $file . '.' . wp_generate_password( 6, false ) . '.tmp';
+	if ( false !== file_put_contents( $tmp, $pdf ) ) { // phpcs:ignore WordPress.WP.AlternativeFunctions
+		if ( ! @rename( $tmp, $file ) ) { // phpcs:ignore WordPress.PHP.NoSilencedErrors
+			wp_delete_file( $tmp );
+		}
+	}
+}
+
 /* ------------------------------------------------------------------ download route */
 
 add_action( 'rest_api_init', static function () {
@@ -1131,22 +1181,31 @@ add_action( 'rest_api_init', static function () {
 			}
 			$nl   = 'nl' === $req['lang'];
 			$list = in_array( $req['list'], [ 'nl', 'intl' ], true ) ? (string) $req['list'] : ( $nl ? 'nl' : 'intl' );
-			$ip   = preg_replace( '/[^0-9a-f:.]/i', '', (string) ( $_SERVER['REMOTE_ADDR'] ?? '' ) );
-			$key  = 'bv_gi_pdf_' . md5( $ip );
-			$n    = (int) get_transient( $key );
-			if ( $n >= 30 ) {
-				return new WP_Error( 'bv_rate', 'too many reports', [ 'status' => 429 ] );
-			}
+			$ip     = preg_replace( '/[^0-9a-f:.]/i', '', (string) ( $_SERVER['REMOTE_ADDR'] ?? '' ) );
+			$key    = 'bv_gi_pdf_' . md5( $ip );
+			$n      = (int) get_transient( $key );
+			$cached = false;
 			if ( '' === $domain ) {
-				/* No domain: a report for the whole sector. */
+				/* No domain: a report for the whole sector, from the cache when built today. */
 				$s = bv_gi_sector_data( $list, $sector );
 				if ( ! $s ) {
 					return new WP_Error( 'bv_nodata', 'unknown sector', [ 'status' => 404 ] );
 				}
-				set_transient( $key, $n + 1, HOUR_IN_SECONDS );
-				$pdf  = bv_gi_pdf_render_sector( $s, $nl );
+				$pdf    = bv_gi_pdf_cache_get( $s, $nl );
+				$cached = null !== $pdf;
+				if ( ! $cached ) {
+					if ( $n >= 30 ) {
+						return new WP_Error( 'bv_rate', 'too many reports', [ 'status' => 429 ] );
+					}
+					set_transient( $key, $n + 1, HOUR_IN_SECONDS );
+					$pdf = bv_gi_pdf_render_sector( $s, $nl );
+					bv_gi_pdf_cache_put( $s, $nl, $pdf );
+				}
 				$file = sanitize_file_name( 'geo-index-sector-' . sanitize_title( $s['names'][1] ) . '-' . $list . '-' . wp_date( 'Y-m-d' ) . '.pdf' );
 			} else {
+				if ( $n >= 30 ) {
+					return new WP_Error( 'bv_rate', 'too many reports', [ 'status' => 429 ] );
+				}
 				$d = bv_gi_pdf_data( $domain, $list, $sector );
 				if ( ! $d ) {
 					return new WP_Error( 'bv_nodata', $nl ? 'Doe eerst de check voor dit domein.' : 'Run the check for this domain first.', [ 'status' => 404 ] );
@@ -1155,11 +1214,18 @@ add_action( 'rest_api_init', static function () {
 				$pdf  = bv_gi_pdf_render( $d, $nl );
 				$file = sanitize_file_name( 'geo-index-' . $domain . '-' . wp_date( 'Y-m-d' ) . '.pdf' );
 			}
-			nocache_headers();
+			if ( '' === $domain ) {
+				/* Same report for everyone until tomorrow: browsers and proxies may keep it an hour. */
+				header( 'Cache-Control: public, max-age=3600' );
+				header( 'X-BV-PDF-Cache: ' . ( $cached ? 'HIT' : 'MISS' ) );
+			} else {
+				nocache_headers();
+			}
 			header( 'Content-Type: application/pdf' );
 			header( 'Content-Disposition: attachment; filename="' . $file . '"' );
 			header( 'Content-Length: ' . strlen( $pdf ) );
-			header( 'X-Robots-Tag: noindex, nofollow' );
+			/* noindex only: the links in the PDF point to our own pages, so they may be followed. */
+			header( 'X-Robots-Tag: noindex' );
 			echo $pdf; // phpcs:ignore WordPress.Security.EscapeOutput -- binary PDF
 			exit;
 		},
