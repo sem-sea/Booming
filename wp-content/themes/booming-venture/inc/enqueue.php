@@ -54,16 +54,23 @@ add_action( 'wp_head', function () {
 	}
 }, 2 );
 
-/* Google Tag Manager, head. */
+/* Google Tag Manager, head. Since 1.31.1 the container loads after the
+ * page has loaded, or at the first scroll, tap or key press, whichever
+ * comes first. Its 120 KB (with Hotjar and Leadfeeder) no longer competes
+ * with the first paint on mobile (PageSpeed, 8 December 2026). dataLayer
+ * and gtm.start are set at once, so no event or timing is lost. */
 add_action( 'wp_head', function () {
 	$gtm_id = get_option( 'bv_gtm_id', 'GTM-K9532WK5' );
 	if ( ! $gtm_id ) return;
 	?>
-<!-- Google Tag Manager -->
+<!-- Google Tag Manager (loads after the page, 1.31.1) -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+new Date().getTime(),event:'gtm.js'});function go(){if(w.bvGtm)return;w.bvGtm=1;
+var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}
+function later(){if(w.requestIdleCallback)w.requestIdleCallback(go,{timeout:2000});else setTimeout(go,1);}
+if(d.readyState==='complete')later();else w.addEventListener('load',later);
+['pointerdown','keydown','touchstart','scroll'].forEach(function(t){w.addEventListener(t,go,{once:true,passive:true});});
 })(window,document,'script','dataLayer','<?php echo esc_js( $gtm_id ); ?>');</script>
 <!-- End Google Tag Manager -->
 	<?php
